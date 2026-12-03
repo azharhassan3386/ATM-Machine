@@ -1,0 +1,9 @@
+Column,Description
+Transaction_ID,
+Date,
+ATM_ID,
+Card_Type,
+Transaction_Type,
+Amount,
+Status,
+City,

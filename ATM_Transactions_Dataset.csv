@@ -1,0 +1,1001 @@
+Transaction_ID,Date,ATM_ID,Card_Type,Transaction_Type,Amount,Status,City
+TXN000000,2024-01-01 00:00:00,1085,Credit,Balance Inquiry,1106,Failed,Peshawar
+TXN000001,2024-01-01 01:00:00,1063,Debit,Withdrawal,259,Success,Karachi
+TXN000002,2024-01-01 02:00:00,1051,Debit,Deposit,2467,Success,Islamabad
+TXN000003,2024-01-01 03:00:00,1026,Prepaid,Balance Inquiry,3288,Success,Peshawar
+TXN000004,2024-01-01 04:00:00,1030,Credit,Balance Inquiry,3641,Success,Peshawar
+TXN000005,2024-01-01 05:00:00,1004,Prepaid,Deposit,79,Success,Karachi
+TXN000006,2024-01-01 06:00:00,1007,Debit,Withdrawal,1511,Success,Peshawar
+TXN000007,2024-01-01 07:00:00,1001,Debit,Deposit,280,Success,Lahore
+TXN000008,2024-01-01 08:00:00,1017,Credit,Deposit,1815,Success,Karachi
+TXN000009,2024-01-01 09:00:00,1081,Debit,Deposit,135,Success,Karachi
+TXN000010,2024-01-01 10:00:00,1064,Credit,Balance Inquiry,4830,Success,Karachi
+TXN000011,2024-01-01 11:00:00,1091,Credit,Balance Inquiry,2874,Success,Peshawar
+TXN000012,2024-01-01 12:00:00,1050,Debit,Balance Inquiry,1019,Success,Lahore
+TXN000013,2024-01-01 13:00:00,1060,Debit,Withdrawal,3941,Success,Islamabad
+TXN000014,2024-01-01 14:00:00,1097,Prepaid,Deposit,2974,Success,Karachi
+TXN000015,2024-01-01 15:00:00,1072,Prepaid,Withdrawal,369,Success,Karachi
+TXN000016,2024-01-01 16:00:00,1063,Credit,Deposit,3455,Success,Peshawar
+TXN000017,2024-01-01 17:00:00,1054,Prepaid,Withdrawal,1610,Success,Karachi
+TXN000018,2024-01-01 18:00:00,1055,Credit,Withdrawal,600,Success,Karachi
+TXN000019,2024-01-01 19:00:00,1093,Prepaid,Withdrawal,1908,Success,Islamabad
+TXN000020,2024-01-01 20:00:00,1027,Debit,Deposit,53,Success,Karachi
+TXN000021,2024-01-01 21:00:00,1081,Credit,Withdrawal,4499,Success,Lahore
+TXN000022,2024-01-01 22:00:00,1067,Debit,Withdrawal,356,Success,Karachi
+TXN000023,2024-01-01 23:00:00,1000,Credit,Withdrawal,3238,Failed,Lahore
+TXN000024,2024-01-02 00:00:00,1039,Prepaid,Withdrawal,3498,Success,Islamabad
+TXN000025,2024-01-02 01:00:00,1085,Prepaid,Deposit,2035,Success,Islamabad
+TXN000026,2024-01-02 02:00:00,1055,Debit,Withdrawal,2449,Success,Karachi
+TXN000027,2024-01-02 03:00:00,1003,Credit,Withdrawal,4611,Success,Peshawar
+TXN000028,2024-01-02 04:00:00,1076,Debit,Balance Inquiry,3877,Success,Peshawar
+TXN000029,2024-01-02 05:00:00,1072,Debit,Withdrawal,3441,Success,Lahore
+TXN000030,2024-01-02 06:00:00,1084,Credit,Withdrawal,3080,Success,Karachi
+TXN000031,2024-01-02 07:00:00,1017,Prepaid,Balance Inquiry,3367,Success,Karachi
+TXN000032,2024-01-02 08:00:00,1008,Prepaid,Balance Inquiry,1465,Success,Lahore
+TXN000033,2024-01-02 09:00:00,1086,Credit,Withdrawal,3566,Success,Islamabad
+TXN000034,2024-01-02 10:00:00,1002,Debit,Balance Inquiry,588,Success,Karachi
+TXN000035,2024-01-02 11:00:00,1054,Prepaid,Withdrawal,2718,Success,Islamabad
+TXN000036,2024-01-02 12:00:00,1008,Credit,Deposit,2317,Success,Lahore
+TXN000037,2024-01-02 13:00:00,1029,Credit,Balance Inquiry,2348,Success,Karachi
+TXN000038,2024-01-02 14:00:00,1048,Credit,Deposit,3001,Success,Peshawar
+TXN000039,2024-01-02 15:00:00,1042,Debit,Balance Inquiry,4863,Success,Islamabad
+TXN000040,2024-01-02 16:00:00,1040,Prepaid,Balance Inquiry,3892,Success,Islamabad
+TXN000041,2024-01-02 17:00:00,1002,Debit,Balance Inquiry,2867,Success,Islamabad
+TXN000042,2024-01-02 18:00:00,1000,Credit,Withdrawal,1770,Success,Peshawar
+TXN000043,2024-01-02 19:00:00,1012,Credit,Deposit,2042,Success,Islamabad
+TXN000044,2024-01-02 20:00:00,1000,Debit,Withdrawal,4141,Success,Karachi
+TXN000045,2024-01-02 21:00:00,1067,Debit,Withdrawal,486,Success,Lahore
+TXN000046,2024-01-02 22:00:00,1052,Credit,Balance Inquiry,4297,Success,Islamabad
+TXN000047,2024-01-02 23:00:00,1064,Debit,Balance Inquiry,977,Success,Lahore
+TXN000048,2024-01-03 00:00:00,1025,Credit,Balance Inquiry,2326,Success,Peshawar
+TXN000049,2024-01-03 01:00:00,1061,Credit,Deposit,4916,Success,Karachi
+TXN000050,2024-01-03 02:00:00,1076,Debit,Deposit,4804,Success,Lahore
+TXN000051,2024-01-03 03:00:00,1038,Prepaid,Deposit,4809,Success,Peshawar
+TXN000052,2024-01-03 04:00:00,1046,Debit,Balance Inquiry,3297,Success,Lahore
+TXN000053,2024-01-03 05:00:00,1099,Credit,Withdrawal,34,Success,Karachi
+TXN000054,2024-01-03 06:00:00,1080,Debit,Balance Inquiry,2505,Success,Lahore
+TXN000055,2024-01-03 07:00:00,1098,Debit,Withdrawal,407,Success,Karachi
+TXN000056,2024-01-03 08:00:00,1037,Credit,Withdrawal,886,Success,Islamabad
+TXN000057,2024-01-03 09:00:00,1068,Prepaid,Deposit,3400,Success,Lahore
+TXN000058,2024-01-03 10:00:00,1095,Credit,Withdrawal,4601,Success,Lahore
+TXN000059,2024-01-03 11:00:00,1065,Credit,Deposit,1105,Success,Peshawar
+TXN000060,2024-01-03 12:00:00,1084,Debit,Withdrawal,3662,Success,Karachi
+TXN000061,2024-01-03 13:00:00,1068,Prepaid,Deposit,3324,Success,Islamabad
+TXN000062,2024-01-03 14:00:00,1070,Prepaid,Withdrawal,3162,Success,Peshawar
+TXN000063,2024-01-03 15:00:00,1038,Prepaid,Deposit,1064,Success,Karachi
+TXN000064,2024-01-03 16:00:00,1087,Debit,Deposit,4669,Success,Islamabad
+TXN000065,2024-01-03 17:00:00,1013,Prepaid,Balance Inquiry,1996,Failed,Peshawar
+TXN000066,2024-01-03 18:00:00,1057,Credit,Deposit,2573,Success,Islamabad
+TXN000067,2024-01-03 19:00:00,1072,Debit,Deposit,1642,Success,Lahore
+TXN000068,2024-01-03 20:00:00,1084,Prepaid,Deposit,4151,Success,Peshawar
+TXN000069,2024-01-03 21:00:00,1052,Debit,Deposit,1247,Success,Karachi
+TXN000070,2024-01-03 22:00:00,1037,Credit,Deposit,1216,Success,Islamabad
+TXN000071,2024-01-03 23:00:00,1031,Debit,Withdrawal,3880,Success,Islamabad
+TXN000072,2024-01-04 00:00:00,1042,Debit,Withdrawal,4776,Success,Lahore
+TXN000073,2024-01-04 01:00:00,1048,Credit,Withdrawal,1532,Success,Peshawar
+TXN000074,2024-01-04 02:00:00,1071,Credit,Deposit,1793,Success,Lahore
+TXN000075,2024-01-04 03:00:00,1088,Credit,Deposit,4574,Success,Peshawar
+TXN000076,2024-01-04 04:00:00,1007,Debit,Deposit,88,Success,Karachi
+TXN000077,2024-01-04 05:00:00,1093,Debit,Balance Inquiry,959,Success,Karachi
+TXN000078,2024-01-04 06:00:00,1053,Debit,Withdrawal,2311,Success,Lahore
+TXN000079,2024-01-04 07:00:00,1035,Prepaid,Deposit,4476,Success,Lahore
+TXN000080,2024-01-04 08:00:00,1067,Debit,Balance Inquiry,29,Success,Islamabad
+TXN000081,2024-01-04 09:00:00,1057,Prepaid,Withdrawal,784,Success,Karachi
+TXN000082,2024-01-04 10:00:00,1025,Debit,Withdrawal,386,Success,Karachi
+TXN000083,2024-01-04 11:00:00,1032,Debit,Withdrawal,1493,Failed,Lahore
+TXN000084,2024-01-04 12:00:00,1071,Credit,Balance Inquiry,909,Success,Islamabad
+TXN000085,2024-01-04 13:00:00,1059,Credit,Withdrawal,4918,Success,Karachi
+TXN000086,2024-01-04 14:00:00,1050,Credit,Deposit,2445,Success,Islamabad
+TXN000087,2024-01-04 15:00:00,1033,Credit,Deposit,255,Success,Peshawar
+TXN000088,2024-01-04 16:00:00,1076,Credit,Deposit,349,Success,Lahore
+TXN000089,2024-01-04 17:00:00,1039,Prepaid,Balance Inquiry,4194,Success,Lahore
+TXN000090,2024-01-04 18:00:00,1032,Prepaid,Balance Inquiry,3570,Success,Lahore
+TXN000091,2024-01-04 19:00:00,1089,Debit,Deposit,835,Success,Peshawar
+TXN000092,2024-01-04 20:00:00,1026,Debit,Deposit,4791,Success,Lahore
+TXN000093,2024-01-04 21:00:00,1022,Debit,Deposit,2605,Success,Islamabad
+TXN000094,2024-01-04 22:00:00,1071,Debit,Withdrawal,4006,Success,Karachi
+TXN000095,2024-01-04 23:00:00,1062,Prepaid,Deposit,4791,Success,Islamabad
+TXN000096,2024-01-05 00:00:00,1004,Prepaid,Balance Inquiry,2336,Success,Karachi
+TXN000097,2024-01-05 01:00:00,1008,Credit,Withdrawal,612,Success,Peshawar
+TXN000098,2024-01-05 02:00:00,1037,Prepaid,Withdrawal,4644,Success,Lahore
+TXN000099,2024-01-05 03:00:00,1083,Prepaid,Withdrawal,1896,Success,Islamabad
+TXN000100,2024-01-05 04:00:00,1040,Prepaid,Deposit,2476,Success,Lahore
+TXN000101,2024-01-05 05:00:00,1078,Credit,Deposit,2550,Success,Peshawar
+TXN000102,2024-01-05 06:00:00,1031,Credit,Balance Inquiry,2136,Success,Peshawar
+TXN000103,2024-01-05 07:00:00,1023,Credit,Deposit,3268,Success,Karachi
+TXN000104,2024-01-05 08:00:00,1079,Debit,Withdrawal,2794,Success,Lahore
+TXN000105,2024-01-05 09:00:00,1087,Debit,Withdrawal,1694,Success,Lahore
+TXN000106,2024-01-05 10:00:00,1007,Prepaid,Deposit,1577,Success,Islamabad
+TXN000107,2024-01-05 11:00:00,1005,Debit,Balance Inquiry,1258,Success,Islamabad
+TXN000108,2024-01-05 12:00:00,1067,Debit,Balance Inquiry,182,Success,Islamabad
+TXN000109,2024-01-05 13:00:00,1033,Credit,Deposit,4540,Success,Karachi
+TXN000110,2024-01-05 14:00:00,1057,Credit,Balance Inquiry,3186,Success,Islamabad
+TXN000111,2024-01-05 15:00:00,1015,Debit,Balance Inquiry,60,Success,Islamabad
+TXN000112,2024-01-05 16:00:00,1086,Debit,Deposit,167,Success,Lahore
+TXN000113,2024-01-05 17:00:00,1045,Prepaid,Withdrawal,4906,Success,Lahore
+TXN000114,2024-01-05 18:00:00,1089,Debit,Withdrawal,4894,Success,Islamabad
+TXN000115,2024-01-05 19:00:00,1079,Debit,Balance Inquiry,763,Success,Islamabad
+TXN000116,2024-01-05 20:00:00,1070,Credit,Deposit,4713,Success,Peshawar
+TXN000117,2024-01-05 21:00:00,1023,Prepaid,Withdrawal,1170,Success,Peshawar
+TXN000118,2024-01-05 22:00:00,1076,Credit,Deposit,4681,Success,Karachi
+TXN000119,2024-01-05 23:00:00,1005,Credit,Balance Inquiry,3663,Success,Islamabad
+TXN000120,2024-01-06 00:00:00,1057,Prepaid,Deposit,1257,Success,Peshawar
+TXN000121,2024-01-06 01:00:00,1040,Credit,Withdrawal,3770,Success,Peshawar
+TXN000122,2024-01-06 02:00:00,1099,Credit,Withdrawal,4524,Success,Lahore
+TXN000123,2024-01-06 03:00:00,1019,Prepaid,Withdrawal,2574,Failed,Lahore
+TXN000124,2024-01-06 04:00:00,1094,Prepaid,Deposit,3467,Success,Karachi
+TXN000125,2024-01-06 05:00:00,1009,Debit,Balance Inquiry,127,Success,Lahore
+TXN000126,2024-01-06 06:00:00,1062,Prepaid,Deposit,4817,Success,Karachi
+TXN000127,2024-01-06 07:00:00,1058,Debit,Deposit,1128,Success,Peshawar
+TXN000128,2024-01-06 08:00:00,1089,Prepaid,Balance Inquiry,2146,Success,Islamabad
+TXN000129,2024-01-06 09:00:00,1029,Debit,Balance Inquiry,1055,Success,Lahore
+TXN000130,2024-01-06 10:00:00,1090,Prepaid,Withdrawal,4761,Success,Lahore
+TXN000131,2024-01-06 11:00:00,1067,Debit,Balance Inquiry,4463,Success,Lahore
+TXN000132,2024-01-06 12:00:00,1089,Prepaid,Withdrawal,731,Success,Lahore
+TXN000133,2024-01-06 13:00:00,1019,Credit,Balance Inquiry,2304,Success,Karachi
+TXN000134,2024-01-06 14:00:00,1075,Credit,Withdrawal,217,Success,Lahore
+TXN000135,2024-01-06 15:00:00,1094,Debit,Deposit,3841,Success,Islamabad
+TXN000136,2024-01-06 16:00:00,1004,Debit,Deposit,4369,Success,Lahore
+TXN000137,2024-01-06 17:00:00,1036,Prepaid,Balance Inquiry,4533,Success,Karachi
+TXN000138,2024-01-06 18:00:00,1063,Debit,Balance Inquiry,3114,Success,Lahore
+TXN000139,2024-01-06 19:00:00,1010,Debit,Deposit,1977,Success,Karachi
+TXN000140,2024-01-06 20:00:00,1051,Credit,Deposit,4918,Failed,Karachi
+TXN000141,2024-01-06 21:00:00,1062,Credit,Withdrawal,4620,Success,Peshawar
+TXN000142,2024-01-06 22:00:00,1076,Credit,Withdrawal,4779,Success,Peshawar
+TXN000143,2024-01-06 23:00:00,1092,Credit,Balance Inquiry,3408,Success,Karachi
+TXN000144,2024-01-07 00:00:00,1040,Debit,Balance Inquiry,2643,Success,Karachi
+TXN000145,2024-01-07 01:00:00,1044,Debit,Balance Inquiry,3032,Success,Islamabad
+TXN000146,2024-01-07 02:00:00,1047,Debit,Withdrawal,1699,Success,Peshawar
+TXN000147,2024-01-07 03:00:00,1095,Credit,Withdrawal,2264,Failed,Lahore
+TXN000148,2024-01-07 04:00:00,1019,Credit,Deposit,1976,Success,Peshawar
+TXN000149,2024-01-07 05:00:00,1049,Debit,Balance Inquiry,2221,Success,Lahore
+TXN000150,2024-01-07 06:00:00,1004,Prepaid,Balance Inquiry,235,Success,Karachi
+TXN000151,2024-01-07 07:00:00,1042,Debit,Deposit,1633,Success,Peshawar
+TXN000152,2024-01-07 08:00:00,1094,Credit,Deposit,64,Success,Peshawar
+TXN000153,2024-01-07 09:00:00,1062,Prepaid,Balance Inquiry,1408,Success,Peshawar
+TXN000154,2024-01-07 10:00:00,1034,Prepaid,Balance Inquiry,2460,Success,Peshawar
+TXN000155,2024-01-07 11:00:00,1099,Credit,Withdrawal,2436,Success,Peshawar
+TXN000156,2024-01-07 12:00:00,1060,Credit,Deposit,942,Success,Lahore
+TXN000157,2024-01-07 13:00:00,1094,Credit,Withdrawal,2050,Success,Karachi
+TXN000158,2024-01-07 14:00:00,1001,Credit,Balance Inquiry,1866,Failed,Islamabad
+TXN000159,2024-01-07 15:00:00,1046,Credit,Balance Inquiry,1326,Success,Karachi
+TXN000160,2024-01-07 16:00:00,1083,Credit,Withdrawal,3845,Success,Islamabad
+TXN000161,2024-01-07 17:00:00,1075,Credit,Deposit,387,Success,Peshawar
+TXN000162,2024-01-07 18:00:00,1040,Prepaid,Withdrawal,172,Success,Lahore
+TXN000163,2024-01-07 19:00:00,1049,Credit,Withdrawal,4866,Success,Lahore
+TXN000164,2024-01-07 20:00:00,1042,Debit,Withdrawal,3028,Success,Lahore
+TXN000165,2024-01-07 21:00:00,1052,Debit,Deposit,2872,Success,Peshawar
+TXN000166,2024-01-07 22:00:00,1023,Credit,Deposit,2688,Success,Lahore
+TXN000167,2024-01-07 23:00:00,1078,Credit,Balance Inquiry,1693,Success,Lahore
+TXN000168,2024-01-08 00:00:00,1007,Prepaid,Balance Inquiry,1673,Success,Islamabad
+TXN000169,2024-01-08 01:00:00,1041,Prepaid,Deposit,4204,Success,Islamabad
+TXN000170,2024-01-08 02:00:00,1028,Debit,Withdrawal,1843,Success,Lahore
+TXN000171,2024-01-08 03:00:00,1073,Prepaid,Deposit,2445,Success,Lahore
+TXN000172,2024-01-08 04:00:00,1074,Credit,Withdrawal,4523,Success,Lahore
+TXN000173,2024-01-08 05:00:00,1071,Credit,Deposit,4182,Success,Lahore
+TXN000174,2024-01-08 06:00:00,1092,Prepaid,Deposit,1408,Success,Karachi
+TXN000175,2024-01-08 07:00:00,1093,Debit,Balance Inquiry,840,Success,Lahore
+TXN000176,2024-01-08 08:00:00,1018,Credit,Balance Inquiry,4876,Success,Islamabad
+TXN000177,2024-01-08 09:00:00,1011,Debit,Deposit,745,Success,Karachi
+TXN000178,2024-01-08 10:00:00,1013,Prepaid,Withdrawal,2603,Success,Lahore
+TXN000179,2024-01-08 11:00:00,1072,Debit,Balance Inquiry,1191,Success,Lahore
+TXN000180,2024-01-08 12:00:00,1097,Prepaid,Balance Inquiry,3927,Success,Karachi
+TXN000181,2024-01-08 13:00:00,1092,Prepaid,Withdrawal,4303,Failed,Lahore
+TXN000182,2024-01-08 14:00:00,1066,Prepaid,Balance Inquiry,3378,Success,Karachi
+TXN000183,2024-01-08 15:00:00,1096,Credit,Balance Inquiry,3827,Success,Karachi
+TXN000184,2024-01-08 16:00:00,1087,Credit,Deposit,2567,Success,Lahore
+TXN000185,2024-01-08 17:00:00,1001,Prepaid,Withdrawal,1653,Success,Peshawar
+TXN000186,2024-01-08 18:00:00,1011,Debit,Withdrawal,83,Success,Lahore
+TXN000187,2024-01-08 19:00:00,1086,Credit,Balance Inquiry,4669,Success,Islamabad
+TXN000188,2024-01-08 20:00:00,1008,Debit,Deposit,2709,Success,Islamabad
+TXN000189,2024-01-08 21:00:00,1098,Prepaid,Withdrawal,4304,Success,Lahore
+TXN000190,2024-01-08 22:00:00,1082,Prepaid,Withdrawal,1847,Success,Peshawar
+TXN000191,2024-01-08 23:00:00,1095,Credit,Withdrawal,1952,Success,Islamabad
+TXN000192,2024-01-09 00:00:00,1036,Credit,Balance Inquiry,1605,Success,Lahore
+TXN000193,2024-01-09 01:00:00,1014,Prepaid,Withdrawal,3007,Success,Lahore
+TXN000194,2024-01-09 02:00:00,1051,Debit,Deposit,1710,Success,Karachi
+TXN000195,2024-01-09 03:00:00,1097,Debit,Balance Inquiry,4924,Success,Lahore
+TXN000196,2024-01-09 04:00:00,1036,Debit,Deposit,2021,Success,Lahore
+TXN000197,2024-01-09 05:00:00,1088,Prepaid,Withdrawal,3537,Success,Karachi
+TXN000198,2024-01-09 06:00:00,1038,Credit,Withdrawal,1475,Success,Karachi
+TXN000199,2024-01-09 07:00:00,1082,Debit,Deposit,1004,Success,Islamabad
+TXN000200,2024-01-09 08:00:00,1022,Credit,Balance Inquiry,2334,Success,Peshawar
+TXN000201,2024-01-09 09:00:00,1047,Debit,Withdrawal,3001,Success,Karachi
+TXN000202,2024-01-09 10:00:00,1032,Credit,Balance Inquiry,3551,Failed,Karachi
+TXN000203,2024-01-09 11:00:00,1023,Prepaid,Deposit,4458,Success,Karachi
+TXN000204,2024-01-09 12:00:00,1089,Prepaid,Balance Inquiry,3071,Success,Peshawar
+TXN000205,2024-01-09 13:00:00,1080,Prepaid,Withdrawal,2670,Success,Islamabad
+TXN000206,2024-01-09 14:00:00,1013,Debit,Balance Inquiry,2370,Success,Karachi
+TXN000207,2024-01-09 15:00:00,1092,Credit,Withdrawal,2347,Success,Lahore
+TXN000208,2024-01-09 16:00:00,1097,Prepaid,Deposit,188,Success,Karachi
+TXN000209,2024-01-09 17:00:00,1026,Prepaid,Balance Inquiry,3732,Success,Lahore
+TXN000210,2024-01-09 18:00:00,1042,Debit,Deposit,4897,Success,Islamabad
+TXN000211,2024-01-09 19:00:00,1053,Credit,Withdrawal,2281,Success,Peshawar
+TXN000212,2024-01-09 20:00:00,1065,Credit,Balance Inquiry,1749,Success,Peshawar
+TXN000213,2024-01-09 21:00:00,1044,Debit,Withdrawal,3173,Success,Peshawar
+TXN000214,2024-01-09 22:00:00,1014,Prepaid,Deposit,2289,Failed,Peshawar
+TXN000215,2024-01-09 23:00:00,1093,Prepaid,Deposit,54,Success,Islamabad
+TXN000216,2024-01-10 00:00:00,1069,Prepaid,Balance Inquiry,3218,Success,Karachi
+TXN000217,2024-01-10 01:00:00,1004,Debit,Withdrawal,3818,Success,Karachi
+TXN000218,2024-01-10 02:00:00,1081,Credit,Withdrawal,1384,Success,Islamabad
+TXN000219,2024-01-10 03:00:00,1073,Debit,Withdrawal,4805,Success,Islamabad
+TXN000220,2024-01-10 04:00:00,1018,Prepaid,Withdrawal,2046,Success,Lahore
+TXN000221,2024-01-10 05:00:00,1061,Credit,Balance Inquiry,4229,Success,Peshawar
+TXN000222,2024-01-10 06:00:00,1050,Credit,Deposit,3712,Success,Peshawar
+TXN000223,2024-01-10 07:00:00,1002,Credit,Deposit,4087,Success,Karachi
+TXN000224,2024-01-10 08:00:00,1092,Prepaid,Withdrawal,3068,Success,Karachi
+TXN000225,2024-01-10 09:00:00,1071,Debit,Balance Inquiry,2378,Success,Karachi
+TXN000226,2024-01-10 10:00:00,1031,Debit,Deposit,3167,Success,Peshawar
+TXN000227,2024-01-10 11:00:00,1001,Credit,Balance Inquiry,3682,Success,Karachi
+TXN000228,2024-01-10 12:00:00,1009,Credit,Deposit,4197,Success,Islamabad
+TXN000229,2024-01-10 13:00:00,1075,Credit,Withdrawal,2456,Success,Peshawar
+TXN000230,2024-01-10 14:00:00,1014,Prepaid,Withdrawal,3891,Success,Islamabad
+TXN000231,2024-01-10 15:00:00,1051,Credit,Withdrawal,585,Success,Peshawar
+TXN000232,2024-01-10 16:00:00,1089,Prepaid,Withdrawal,1506,Success,Peshawar
+TXN000233,2024-01-10 17:00:00,1092,Prepaid,Withdrawal,187,Success,Peshawar
+TXN000234,2024-01-10 18:00:00,1026,Credit,Deposit,2280,Success,Peshawar
+TXN000235,2024-01-10 19:00:00,1006,Debit,Deposit,1754,Success,Lahore
+TXN000236,2024-01-10 20:00:00,1049,Prepaid,Balance Inquiry,3900,Success,Islamabad
+TXN000237,2024-01-10 21:00:00,1084,Debit,Deposit,4186,Success,Peshawar
+TXN000238,2024-01-10 22:00:00,1062,Debit,Withdrawal,1661,Success,Islamabad
+TXN000239,2024-01-10 23:00:00,1006,Prepaid,Balance Inquiry,2361,Success,Islamabad
+TXN000240,2024-01-11 00:00:00,1065,Debit,Balance Inquiry,4276,Success,Karachi
+TXN000241,2024-01-11 01:00:00,1034,Prepaid,Deposit,572,Success,Lahore
+TXN000242,2024-01-11 02:00:00,1022,Credit,Balance Inquiry,3010,Success,Lahore
+TXN000243,2024-01-11 03:00:00,1043,Credit,Deposit,187,Success,Lahore
+TXN000244,2024-01-11 04:00:00,1087,Credit,Balance Inquiry,59,Success,Islamabad
+TXN000245,2024-01-11 05:00:00,1096,Debit,Deposit,2648,Success,Karachi
+TXN000246,2024-01-11 06:00:00,1014,Debit,Withdrawal,4837,Success,Peshawar
+TXN000247,2024-01-11 07:00:00,1056,Credit,Balance Inquiry,1257,Success,Peshawar
+TXN000248,2024-01-11 08:00:00,1076,Credit,Deposit,3303,Success,Lahore
+TXN000249,2024-01-11 09:00:00,1025,Prepaid,Balance Inquiry,3200,Success,Peshawar
+TXN000250,2024-01-11 10:00:00,1027,Prepaid,Deposit,3360,Success,Peshawar
+TXN000251,2024-01-11 11:00:00,1024,Debit,Balance Inquiry,1492,Success,Karachi
+TXN000252,2024-01-11 12:00:00,1020,Debit,Balance Inquiry,2911,Success,Lahore
+TXN000253,2024-01-11 13:00:00,1088,Prepaid,Balance Inquiry,2229,Success,Islamabad
+TXN000254,2024-01-11 14:00:00,1021,Debit,Balance Inquiry,1829,Success,Karachi
+TXN000255,2024-01-11 15:00:00,1022,Credit,Deposit,724,Success,Karachi
+TXN000256,2024-01-11 16:00:00,1012,Prepaid,Deposit,1332,Success,Lahore
+TXN000257,2024-01-11 17:00:00,1012,Prepaid,Withdrawal,2040,Success,Karachi
+TXN000258,2024-01-11 18:00:00,1077,Prepaid,Balance Inquiry,519,Success,Islamabad
+TXN000259,2024-01-11 19:00:00,1028,Prepaid,Balance Inquiry,2851,Success,Karachi
+TXN000260,2024-01-11 20:00:00,1080,Debit,Deposit,2303,Failed,Islamabad
+TXN000261,2024-01-11 21:00:00,1058,Debit,Deposit,2661,Success,Islamabad
+TXN000262,2024-01-11 22:00:00,1085,Credit,Deposit,1394,Success,Peshawar
+TXN000263,2024-01-11 23:00:00,1055,Prepaid,Balance Inquiry,528,Success,Lahore
+TXN000264,2024-01-12 00:00:00,1076,Debit,Balance Inquiry,444,Success,Peshawar
+TXN000265,2024-01-12 01:00:00,1080,Debit,Balance Inquiry,4303,Success,Peshawar
+TXN000266,2024-01-12 02:00:00,1006,Prepaid,Withdrawal,629,Success,Peshawar
+TXN000267,2024-01-12 03:00:00,1056,Debit,Balance Inquiry,3575,Success,Islamabad
+TXN000268,2024-01-12 04:00:00,1045,Prepaid,Balance Inquiry,4378,Success,Lahore
+TXN000269,2024-01-12 05:00:00,1028,Debit,Balance Inquiry,761,Success,Peshawar
+TXN000270,2024-01-12 06:00:00,1045,Debit,Deposit,4640,Success,Karachi
+TXN000271,2024-01-12 07:00:00,1041,Prepaid,Withdrawal,569,Success,Peshawar
+TXN000272,2024-01-12 08:00:00,1049,Debit,Withdrawal,679,Success,Karachi
+TXN000273,2024-01-12 09:00:00,1081,Credit,Deposit,883,Success,Karachi
+TXN000274,2024-01-12 10:00:00,1082,Prepaid,Withdrawal,806,Success,Karachi
+TXN000275,2024-01-12 11:00:00,1062,Credit,Withdrawal,2063,Success,Lahore
+TXN000276,2024-01-12 12:00:00,1071,Debit,Balance Inquiry,726,Success,Lahore
+TXN000277,2024-01-12 13:00:00,1095,Debit,Balance Inquiry,1239,Success,Lahore
+TXN000278,2024-01-12 14:00:00,1063,Credit,Withdrawal,1886,Success,Peshawar
+TXN000279,2024-01-12 15:00:00,1036,Prepaid,Balance Inquiry,1158,Success,Lahore
+TXN000280,2024-01-12 16:00:00,1008,Prepaid,Deposit,542,Success,Islamabad
+TXN000281,2024-01-12 17:00:00,1055,Debit,Withdrawal,3145,Success,Karachi
+TXN000282,2024-01-12 18:00:00,1023,Credit,Deposit,3048,Success,Lahore
+TXN000283,2024-01-12 19:00:00,1059,Debit,Withdrawal,614,Failed,Islamabad
+TXN000284,2024-01-12 20:00:00,1002,Credit,Deposit,819,Success,Karachi
+TXN000285,2024-01-12 21:00:00,1084,Prepaid,Balance Inquiry,1080,Success,Karachi
+TXN000286,2024-01-12 22:00:00,1094,Prepaid,Balance Inquiry,2752,Success,Lahore
+TXN000287,2024-01-12 23:00:00,1014,Credit,Balance Inquiry,4573,Success,Islamabad
+TXN000288,2024-01-13 00:00:00,1081,Debit,Withdrawal,2119,Success,Peshawar
+TXN000289,2024-01-13 01:00:00,1040,Prepaid,Balance Inquiry,606,Success,Lahore
+TXN000290,2024-01-13 02:00:00,1004,Prepaid,Withdrawal,170,Failed,Peshawar
+TXN000291,2024-01-13 03:00:00,1090,Credit,Balance Inquiry,1129,Success,Islamabad
+TXN000292,2024-01-13 04:00:00,1094,Credit,Balance Inquiry,2828,Success,Islamabad
+TXN000293,2024-01-13 05:00:00,1004,Prepaid,Deposit,4544,Success,Islamabad
+TXN000294,2024-01-13 06:00:00,1059,Credit,Withdrawal,360,Failed,Peshawar
+TXN000295,2024-01-13 07:00:00,1082,Debit,Deposit,3909,Success,Islamabad
+TXN000296,2024-01-13 08:00:00,1078,Prepaid,Withdrawal,2560,Success,Lahore
+TXN000297,2024-01-13 09:00:00,1041,Debit,Withdrawal,2252,Success,Karachi
+TXN000298,2024-01-13 10:00:00,1085,Prepaid,Balance Inquiry,1686,Success,Peshawar
+TXN000299,2024-01-13 11:00:00,1082,Credit,Balance Inquiry,4848,Success,Lahore
+TXN000300,2024-01-13 12:00:00,1011,Prepaid,Withdrawal,1958,Success,Lahore
+TXN000301,2024-01-13 13:00:00,1000,Credit,Deposit,1648,Success,Lahore
+TXN000302,2024-01-13 14:00:00,1010,Credit,Balance Inquiry,2215,Success,Islamabad
+TXN000303,2024-01-13 15:00:00,1036,Credit,Withdrawal,2976,Success,Peshawar
+TXN000304,2024-01-13 16:00:00,1010,Prepaid,Balance Inquiry,1258,Success,Islamabad
+TXN000305,2024-01-13 17:00:00,1007,Prepaid,Deposit,1032,Failed,Islamabad
+TXN000306,2024-01-13 18:00:00,1025,Credit,Deposit,4336,Success,Peshawar
+TXN000307,2024-01-13 19:00:00,1065,Debit,Deposit,2306,Success,Lahore
+TXN000308,2024-01-13 20:00:00,1052,Credit,Deposit,2234,Success,Peshawar
+TXN000309,2024-01-13 21:00:00,1027,Prepaid,Deposit,1241,Success,Karachi
+TXN000310,2024-01-13 22:00:00,1095,Prepaid,Withdrawal,4831,Success,Lahore
+TXN000311,2024-01-13 23:00:00,1070,Prepaid,Withdrawal,3609,Success,Karachi
+TXN000312,2024-01-14 00:00:00,1063,Prepaid,Balance Inquiry,4780,Success,Peshawar
+TXN000313,2024-01-14 01:00:00,1094,Debit,Withdrawal,937,Success,Karachi
+TXN000314,2024-01-14 02:00:00,1078,Credit,Balance Inquiry,175,Success,Karachi
+TXN000315,2024-01-14 03:00:00,1012,Debit,Deposit,4432,Success,Peshawar
+TXN000316,2024-01-14 04:00:00,1003,Debit,Withdrawal,4166,Success,Lahore
+TXN000317,2024-01-14 05:00:00,1086,Debit,Deposit,4486,Success,Karachi
+TXN000318,2024-01-14 06:00:00,1040,Credit,Deposit,1398,Success,Karachi
+TXN000319,2024-01-14 07:00:00,1005,Credit,Withdrawal,3847,Success,Islamabad
+TXN000320,2024-01-14 08:00:00,1047,Credit,Balance Inquiry,222,Success,Islamabad
+TXN000321,2024-01-14 09:00:00,1038,Prepaid,Deposit,4431,Success,Peshawar
+TXN000322,2024-01-14 10:00:00,1043,Prepaid,Balance Inquiry,4930,Success,Lahore
+TXN000323,2024-01-14 11:00:00,1042,Debit,Balance Inquiry,1525,Success,Karachi
+TXN000324,2024-01-14 12:00:00,1031,Credit,Withdrawal,1824,Success,Lahore
+TXN000325,2024-01-14 13:00:00,1048,Prepaid,Withdrawal,277,Success,Peshawar
+TXN000326,2024-01-14 14:00:00,1049,Credit,Deposit,2543,Success,Lahore
+TXN000327,2024-01-14 15:00:00,1097,Credit,Deposit,4543,Success,Karachi
+TXN000328,2024-01-14 16:00:00,1069,Credit,Withdrawal,2505,Success,Peshawar
+TXN000329,2024-01-14 17:00:00,1077,Debit,Balance Inquiry,2892,Success,Peshawar
+TXN000330,2024-01-14 18:00:00,1000,Credit,Deposit,4527,Success,Karachi
+TXN000331,2024-01-14 19:00:00,1030,Credit,Balance Inquiry,238,Success,Islamabad
+TXN000332,2024-01-14 20:00:00,1098,Credit,Balance Inquiry,1922,Success,Peshawar
+TXN000333,2024-01-14 21:00:00,1026,Credit,Withdrawal,3884,Failed,Peshawar
+TXN000334,2024-01-14 22:00:00,1050,Debit,Balance Inquiry,3237,Success,Peshawar
+TXN000335,2024-01-14 23:00:00,1086,Debit,Balance Inquiry,1621,Success,Lahore
+TXN000336,2024-01-15 00:00:00,1063,Prepaid,Deposit,2622,Success,Islamabad
+TXN000337,2024-01-15 01:00:00,1088,Debit,Deposit,4760,Success,Lahore
+TXN000338,2024-01-15 02:00:00,1016,Prepaid,Deposit,4313,Success,Peshawar
+TXN000339,2024-01-15 03:00:00,1051,Credit,Balance Inquiry,4923,Success,Islamabad
+TXN000340,2024-01-15 04:00:00,1063,Credit,Withdrawal,352,Success,Lahore
+TXN000341,2024-01-15 05:00:00,1034,Prepaid,Deposit,3021,Success,Islamabad
+TXN000342,2024-01-15 06:00:00,1057,Debit,Withdrawal,4851,Success,Peshawar
+TXN000343,2024-01-15 07:00:00,1099,Credit,Balance Inquiry,4541,Success,Peshawar
+TXN000344,2024-01-15 08:00:00,1073,Prepaid,Deposit,3050,Success,Karachi
+TXN000345,2024-01-15 09:00:00,1031,Prepaid,Balance Inquiry,1798,Success,Karachi
+TXN000346,2024-01-15 10:00:00,1006,Prepaid,Deposit,252,Failed,Islamabad
+TXN000347,2024-01-15 11:00:00,1018,Debit,Balance Inquiry,1387,Success,Lahore
+TXN000348,2024-01-15 12:00:00,1027,Credit,Balance Inquiry,3725,Success,Lahore
+TXN000349,2024-01-15 13:00:00,1088,Debit,Balance Inquiry,3656,Failed,Karachi
+TXN000350,2024-01-15 14:00:00,1027,Credit,Balance Inquiry,1167,Success,Peshawar
+TXN000351,2024-01-15 15:00:00,1081,Debit,Withdrawal,2803,Success,Lahore
+TXN000352,2024-01-15 16:00:00,1027,Debit,Withdrawal,3697,Success,Islamabad
+TXN000353,2024-01-15 17:00:00,1066,Credit,Balance Inquiry,142,Success,Lahore
+TXN000354,2024-01-15 18:00:00,1052,Prepaid,Balance Inquiry,1204,Success,Islamabad
+TXN000355,2024-01-15 19:00:00,1095,Debit,Withdrawal,1756,Success,Karachi
+TXN000356,2024-01-15 20:00:00,1056,Credit,Withdrawal,4633,Success,Islamabad
+TXN000357,2024-01-15 21:00:00,1092,Credit,Withdrawal,63,Success,Lahore
+TXN000358,2024-01-15 22:00:00,1096,Prepaid,Withdrawal,424,Success,Lahore
+TXN000359,2024-01-15 23:00:00,1074,Prepaid,Deposit,1559,Success,Peshawar
+TXN000360,2024-01-16 00:00:00,1062,Prepaid,Balance Inquiry,4702,Success,Peshawar
+TXN000361,2024-01-16 01:00:00,1086,Debit,Balance Inquiry,2349,Success,Islamabad
+TXN000362,2024-01-16 02:00:00,1099,Credit,Withdrawal,898,Success,Islamabad
+TXN000363,2024-01-16 03:00:00,1024,Debit,Withdrawal,1822,Success,Islamabad
+TXN000364,2024-01-16 04:00:00,1056,Debit,Balance Inquiry,3189,Success,Lahore
+TXN000365,2024-01-16 05:00:00,1014,Prepaid,Withdrawal,2630,Success,Peshawar
+TXN000366,2024-01-16 06:00:00,1010,Credit,Balance Inquiry,1041,Success,Lahore
+TXN000367,2024-01-16 07:00:00,1067,Credit,Deposit,166,Success,Islamabad
+TXN000368,2024-01-16 08:00:00,1004,Credit,Balance Inquiry,3462,Success,Islamabad
+TXN000369,2024-01-16 09:00:00,1071,Debit,Balance Inquiry,4745,Success,Lahore
+TXN000370,2024-01-16 10:00:00,1082,Prepaid,Balance Inquiry,3800,Success,Lahore
+TXN000371,2024-01-16 11:00:00,1016,Debit,Withdrawal,1071,Success,Islamabad
+TXN000372,2024-01-16 12:00:00,1068,Debit,Withdrawal,35,Success,Karachi
+TXN000373,2024-01-16 13:00:00,1039,Prepaid,Balance Inquiry,438,Success,Karachi
+TXN000374,2024-01-16 14:00:00,1089,Credit,Deposit,3785,Success,Karachi
+TXN000375,2024-01-16 15:00:00,1091,Prepaid,Deposit,3038,Success,Islamabad
+TXN000376,2024-01-16 16:00:00,1057,Prepaid,Balance Inquiry,2600,Success,Islamabad
+TXN000377,2024-01-16 17:00:00,1056,Prepaid,Deposit,3361,Success,Lahore
+TXN000378,2024-01-16 18:00:00,1071,Debit,Withdrawal,2564,Success,Karachi
+TXN000379,2024-01-16 19:00:00,1057,Credit,Balance Inquiry,1617,Success,Peshawar
+TXN000380,2024-01-16 20:00:00,1074,Prepaid,Balance Inquiry,318,Failed,Karachi
+TXN000381,2024-01-16 21:00:00,1019,Debit,Withdrawal,4578,Success,Lahore
+TXN000382,2024-01-16 22:00:00,1078,Prepaid,Balance Inquiry,3037,Success,Peshawar
+TXN000383,2024-01-16 23:00:00,1052,Debit,Deposit,789,Success,Islamabad
+TXN000384,2024-01-17 00:00:00,1075,Debit,Balance Inquiry,3368,Success,Islamabad
+TXN000385,2024-01-17 01:00:00,1052,Credit,Withdrawal,876,Success,Lahore
+TXN000386,2024-01-17 02:00:00,1030,Credit,Withdrawal,4651,Success,Lahore
+TXN000387,2024-01-17 03:00:00,1008,Prepaid,Balance Inquiry,4221,Success,Karachi
+TXN000388,2024-01-17 04:00:00,1052,Prepaid,Withdrawal,598,Success,Karachi
+TXN000389,2024-01-17 05:00:00,1098,Credit,Balance Inquiry,2256,Success,Islamabad
+TXN000390,2024-01-17 06:00:00,1003,Credit,Withdrawal,418,Success,Lahore
+TXN000391,2024-01-17 07:00:00,1057,Debit,Withdrawal,2807,Success,Peshawar
+TXN000392,2024-01-17 08:00:00,1044,Debit,Deposit,3935,Success,Lahore
+TXN000393,2024-01-17 09:00:00,1000,Prepaid,Balance Inquiry,3843,Success,Karachi
+TXN000394,2024-01-17 10:00:00,1054,Credit,Balance Inquiry,2044,Success,Lahore
+TXN000395,2024-01-17 11:00:00,1077,Credit,Withdrawal,2388,Success,Karachi
+TXN000396,2024-01-17 12:00:00,1074,Debit,Balance Inquiry,3101,Success,Karachi
+TXN000397,2024-01-17 13:00:00,1097,Prepaid,Deposit,4454,Success,Peshawar
+TXN000398,2024-01-17 14:00:00,1052,Credit,Deposit,311,Success,Islamabad
+TXN000399,2024-01-17 15:00:00,1058,Credit,Withdrawal,1135,Success,Lahore
+TXN000400,2024-01-17 16:00:00,1096,Prepaid,Deposit,540,Success,Karachi
+TXN000401,2024-01-17 17:00:00,1031,Prepaid,Withdrawal,2457,Success,Islamabad
+TXN000402,2024-01-17 18:00:00,1079,Debit,Withdrawal,35,Success,Lahore
+TXN000403,2024-01-17 19:00:00,1018,Debit,Deposit,866,Success,Islamabad
+TXN000404,2024-01-17 20:00:00,1036,Prepaid,Withdrawal,2273,Success,Islamabad
+TXN000405,2024-01-17 21:00:00,1067,Prepaid,Balance Inquiry,1204,Success,Islamabad
+TXN000406,2024-01-17 22:00:00,1057,Prepaid,Balance Inquiry,2156,Success,Karachi
+TXN000407,2024-01-17 23:00:00,1019,Credit,Withdrawal,3074,Success,Peshawar
+TXN000408,2024-01-18 00:00:00,1065,Debit,Deposit,3835,Success,Karachi
+TXN000409,2024-01-18 01:00:00,1057,Credit,Deposit,3017,Success,Lahore
+TXN000410,2024-01-18 02:00:00,1092,Debit,Deposit,3968,Success,Karachi
+TXN000411,2024-01-18 03:00:00,1060,Debit,Deposit,1918,Success,Islamabad
+TXN000412,2024-01-18 04:00:00,1088,Prepaid,Balance Inquiry,2958,Success,Islamabad
+TXN000413,2024-01-18 05:00:00,1096,Prepaid,Balance Inquiry,65,Success,Karachi
+TXN000414,2024-01-18 06:00:00,1008,Debit,Deposit,4544,Success,Peshawar
+TXN000415,2024-01-18 07:00:00,1007,Debit,Withdrawal,2252,Success,Peshawar
+TXN000416,2024-01-18 08:00:00,1050,Prepaid,Balance Inquiry,589,Success,Karachi
+TXN000417,2024-01-18 09:00:00,1049,Credit,Withdrawal,1363,Success,Islamabad
+TXN000418,2024-01-18 10:00:00,1055,Prepaid,Deposit,175,Success,Karachi
+TXN000419,2024-01-18 11:00:00,1074,Credit,Withdrawal,4976,Success,Lahore
+TXN000420,2024-01-18 12:00:00,1031,Prepaid,Withdrawal,3263,Success,Karachi
+TXN000421,2024-01-18 13:00:00,1017,Prepaid,Deposit,2900,Success,Karachi
+TXN000422,2024-01-18 14:00:00,1068,Debit,Deposit,2170,Success,Peshawar
+TXN000423,2024-01-18 15:00:00,1038,Credit,Balance Inquiry,4430,Success,Islamabad
+TXN000424,2024-01-18 16:00:00,1092,Prepaid,Deposit,2081,Success,Lahore
+TXN000425,2024-01-18 17:00:00,1006,Prepaid,Deposit,3462,Success,Karachi
+TXN000426,2024-01-18 18:00:00,1070,Prepaid,Deposit,3534,Success,Islamabad
+TXN000427,2024-01-18 19:00:00,1072,Credit,Deposit,475,Success,Lahore
+TXN000428,2024-01-18 20:00:00,1027,Debit,Deposit,1128,Success,Lahore
+TXN000429,2024-01-18 21:00:00,1008,Prepaid,Withdrawal,2463,Success,Islamabad
+TXN000430,2024-01-18 22:00:00,1031,Prepaid,Deposit,2749,Success,Karachi
+TXN000431,2024-01-18 23:00:00,1039,Prepaid,Deposit,4749,Failed,Lahore
+TXN000432,2024-01-19 00:00:00,1097,Credit,Balance Inquiry,4631,Success,Lahore
+TXN000433,2024-01-19 01:00:00,1087,Prepaid,Withdrawal,2666,Success,Islamabad
+TXN000434,2024-01-19 02:00:00,1023,Debit,Deposit,1613,Success,Karachi
+TXN000435,2024-01-19 03:00:00,1047,Prepaid,Deposit,724,Success,Peshawar
+TXN000436,2024-01-19 04:00:00,1059,Prepaid,Deposit,3013,Success,Karachi
+TXN000437,2024-01-19 05:00:00,1091,Prepaid,Balance Inquiry,3817,Success,Karachi
+TXN000438,2024-01-19 06:00:00,1013,Prepaid,Withdrawal,3122,Success,Peshawar
+TXN000439,2024-01-19 07:00:00,1076,Debit,Withdrawal,3894,Success,Lahore
+TXN000440,2024-01-19 08:00:00,1092,Debit,Balance Inquiry,4504,Success,Islamabad
+TXN000441,2024-01-19 09:00:00,1091,Debit,Withdrawal,3677,Success,Karachi
+TXN000442,2024-01-19 10:00:00,1027,Prepaid,Deposit,3974,Success,Karachi
+TXN000443,2024-01-19 11:00:00,1012,Credit,Withdrawal,3310,Success,Peshawar
+TXN000444,2024-01-19 12:00:00,1059,Prepaid,Withdrawal,4032,Success,Islamabad
+TXN000445,2024-01-19 13:00:00,1007,Debit,Deposit,4257,Success,Islamabad
+TXN000446,2024-01-19 14:00:00,1012,Credit,Deposit,3118,Success,Peshawar
+TXN000447,2024-01-19 15:00:00,1007,Credit,Withdrawal,2162,Success,Peshawar
+TXN000448,2024-01-19 16:00:00,1021,Prepaid,Deposit,3216,Success,Peshawar
+TXN000449,2024-01-19 17:00:00,1086,Debit,Balance Inquiry,1714,Success,Islamabad
+TXN000450,2024-01-19 18:00:00,1067,Prepaid,Deposit,196,Success,Islamabad
+TXN000451,2024-01-19 19:00:00,1063,Prepaid,Balance Inquiry,4480,Success,Lahore
+TXN000452,2024-01-19 20:00:00,1098,Credit,Balance Inquiry,2672,Success,Lahore
+TXN000453,2024-01-19 21:00:00,1049,Prepaid,Deposit,447,Success,Islamabad
+TXN000454,2024-01-19 22:00:00,1003,Prepaid,Deposit,1001,Success,Islamabad
+TXN000455,2024-01-19 23:00:00,1016,Debit,Balance Inquiry,4846,Success,Lahore
+TXN000456,2024-01-20 00:00:00,1026,Prepaid,Deposit,3995,Success,Islamabad
+TXN000457,2024-01-20 01:00:00,1067,Credit,Withdrawal,908,Success,Lahore
+TXN000458,2024-01-20 02:00:00,1035,Prepaid,Deposit,2138,Success,Lahore
+TXN000459,2024-01-20 03:00:00,1031,Credit,Deposit,1684,Success,Islamabad
+TXN000460,2024-01-20 04:00:00,1011,Debit,Deposit,4364,Success,Peshawar
+TXN000461,2024-01-20 05:00:00,1071,Prepaid,Deposit,4013,Success,Lahore
+TXN000462,2024-01-20 06:00:00,1002,Debit,Withdrawal,1242,Success,Lahore
+TXN000463,2024-01-20 07:00:00,1046,Credit,Withdrawal,642,Success,Peshawar
+TXN000464,2024-01-20 08:00:00,1074,Prepaid,Deposit,4741,Failed,Karachi
+TXN000465,2024-01-20 09:00:00,1050,Prepaid,Deposit,1876,Success,Peshawar
+TXN000466,2024-01-20 10:00:00,1068,Debit,Withdrawal,324,Success,Lahore
+TXN000467,2024-01-20 11:00:00,1078,Credit,Deposit,3251,Success,Lahore
+TXN000468,2024-01-20 12:00:00,1022,Debit,Withdrawal,4392,Success,Karachi
+TXN000469,2024-01-20 13:00:00,1009,Prepaid,Balance Inquiry,1666,Success,Islamabad
+TXN000470,2024-01-20 14:00:00,1005,Credit,Balance Inquiry,3363,Success,Peshawar
+TXN000471,2024-01-20 15:00:00,1057,Credit,Balance Inquiry,4227,Success,Lahore
+TXN000472,2024-01-20 16:00:00,1026,Credit,Balance Inquiry,3356,Success,Lahore
+TXN000473,2024-01-20 17:00:00,1019,Prepaid,Deposit,1486,Success,Karachi
+TXN000474,2024-01-20 18:00:00,1073,Prepaid,Withdrawal,3872,Success,Karachi
+TXN000475,2024-01-20 19:00:00,1080,Credit,Withdrawal,2957,Success,Peshawar
+TXN000476,2024-01-20 20:00:00,1095,Prepaid,Withdrawal,861,Success,Peshawar
+TXN000477,2024-01-20 21:00:00,1048,Debit,Withdrawal,1776,Success,Karachi
+TXN000478,2024-01-20 22:00:00,1052,Credit,Balance Inquiry,4798,Success,Peshawar
+TXN000479,2024-01-20 23:00:00,1098,Prepaid,Withdrawal,566,Success,Islamabad
+TXN000480,2024-01-21 00:00:00,1050,Prepaid,Balance Inquiry,2758,Success,Peshawar
+TXN000481,2024-01-21 01:00:00,1018,Debit,Deposit,1406,Success,Peshawar
+TXN000482,2024-01-21 02:00:00,1025,Credit,Deposit,914,Success,Karachi
+TXN000483,2024-01-21 03:00:00,1096,Credit,Deposit,4084,Success,Islamabad
+TXN000484,2024-01-21 04:00:00,1004,Prepaid,Deposit,1527,Success,Peshawar
+TXN000485,2024-01-21 05:00:00,1080,Credit,Deposit,1598,Success,Karachi
+TXN000486,2024-01-21 06:00:00,1064,Credit,Balance Inquiry,2524,Success,Lahore
+TXN000487,2024-01-21 07:00:00,1048,Debit,Deposit,1739,Success,Lahore
+TXN000488,2024-01-21 08:00:00,1083,Credit,Withdrawal,94,Success,Islamabad
+TXN000489,2024-01-21 09:00:00,1081,Debit,Deposit,4445,Success,Islamabad
+TXN000490,2024-01-21 10:00:00,1043,Credit,Balance Inquiry,3467,Success,Karachi
+TXN000491,2024-01-21 11:00:00,1060,Prepaid,Deposit,4580,Success,Lahore
+TXN000492,2024-01-21 12:00:00,1076,Credit,Withdrawal,2927,Success,Lahore
+TXN000493,2024-01-21 13:00:00,1065,Prepaid,Withdrawal,2878,Success,Peshawar
+TXN000494,2024-01-21 14:00:00,1048,Credit,Withdrawal,4909,Success,Peshawar
+TXN000495,2024-01-21 15:00:00,1091,Debit,Balance Inquiry,569,Success,Lahore
+TXN000496,2024-01-21 16:00:00,1088,Credit,Balance Inquiry,4222,Success,Lahore
+TXN000497,2024-01-21 17:00:00,1006,Prepaid,Withdrawal,1310,Success,Islamabad
+TXN000498,2024-01-21 18:00:00,1054,Credit,Balance Inquiry,3850,Success,Lahore
+TXN000499,2024-01-21 19:00:00,1083,Debit,Withdrawal,3961,Success,Islamabad
+TXN000500,2024-01-21 20:00:00,1008,Prepaid,Deposit,1016,Success,Lahore
+TXN000501,2024-01-21 21:00:00,1038,Debit,Withdrawal,1908,Success,Lahore
+TXN000502,2024-01-21 22:00:00,1050,Debit,Deposit,1960,Success,Peshawar
+TXN000503,2024-01-21 23:00:00,1032,Prepaid,Withdrawal,4642,Success,Lahore
+TXN000504,2024-01-22 00:00:00,1069,Debit,Withdrawal,4831,Success,Karachi
+TXN000505,2024-01-22 01:00:00,1099,Prepaid,Balance Inquiry,1908,Success,Peshawar
+TXN000506,2024-01-22 02:00:00,1036,Prepaid,Balance Inquiry,110,Success,Islamabad
+TXN000507,2024-01-22 03:00:00,1078,Prepaid,Withdrawal,4935,Success,Karachi
+TXN000508,2024-01-22 04:00:00,1011,Prepaid,Balance Inquiry,3834,Success,Karachi
+TXN000509,2024-01-22 05:00:00,1048,Debit,Deposit,3284,Success,Peshawar
+TXN000510,2024-01-22 06:00:00,1000,Credit,Withdrawal,2290,Success,Lahore
+TXN000511,2024-01-22 07:00:00,1042,Prepaid,Withdrawal,1408,Success,Karachi
+TXN000512,2024-01-22 08:00:00,1001,Prepaid,Deposit,3706,Success,Peshawar
+TXN000513,2024-01-22 09:00:00,1087,Credit,Balance Inquiry,2745,Success,Lahore
+TXN000514,2024-01-22 10:00:00,1096,Debit,Deposit,4051,Success,Islamabad
+TXN000515,2024-01-22 11:00:00,1008,Debit,Withdrawal,4005,Success,Islamabad
+TXN000516,2024-01-22 12:00:00,1081,Credit,Withdrawal,3363,Success,Islamabad
+TXN000517,2024-01-22 13:00:00,1070,Prepaid,Balance Inquiry,1255,Success,Peshawar
+TXN000518,2024-01-22 14:00:00,1030,Debit,Deposit,4678,Success,Lahore
+TXN000519,2024-01-22 15:00:00,1078,Prepaid,Balance Inquiry,1490,Success,Islamabad
+TXN000520,2024-01-22 16:00:00,1096,Prepaid,Balance Inquiry,4554,Success,Lahore
+TXN000521,2024-01-22 17:00:00,1079,Debit,Balance Inquiry,2093,Failed,Lahore
+TXN000522,2024-01-22 18:00:00,1069,Prepaid,Balance Inquiry,2335,Success,Karachi
+TXN000523,2024-01-22 19:00:00,1032,Debit,Withdrawal,1827,Success,Peshawar
+TXN000524,2024-01-22 20:00:00,1060,Debit,Balance Inquiry,3187,Success,Islamabad
+TXN000525,2024-01-22 21:00:00,1079,Prepaid,Deposit,4698,Success,Lahore
+TXN000526,2024-01-22 22:00:00,1071,Credit,Withdrawal,211,Success,Karachi
+TXN000527,2024-01-22 23:00:00,1022,Prepaid,Balance Inquiry,3242,Success,Karachi
+TXN000528,2024-01-23 00:00:00,1041,Credit,Withdrawal,1080,Success,Lahore
+TXN000529,2024-01-23 01:00:00,1036,Debit,Balance Inquiry,2957,Success,Peshawar
+TXN000530,2024-01-23 02:00:00,1069,Debit,Balance Inquiry,3501,Success,Lahore
+TXN000531,2024-01-23 03:00:00,1041,Prepaid,Balance Inquiry,4734,Success,Islamabad
+TXN000532,2024-01-23 04:00:00,1041,Debit,Balance Inquiry,2533,Success,Lahore
+TXN000533,2024-01-23 05:00:00,1054,Debit,Deposit,2021,Success,Karachi
+TXN000534,2024-01-23 06:00:00,1057,Credit,Withdrawal,4137,Success,Lahore
+TXN000535,2024-01-23 07:00:00,1011,Prepaid,Deposit,3437,Success,Lahore
+TXN000536,2024-01-23 08:00:00,1092,Debit,Deposit,4771,Failed,Karachi
+TXN000537,2024-01-23 09:00:00,1040,Prepaid,Deposit,859,Success,Karachi
+TXN000538,2024-01-23 10:00:00,1017,Prepaid,Balance Inquiry,3240,Success,Karachi
+TXN000539,2024-01-23 11:00:00,1000,Debit,Withdrawal,4172,Success,Islamabad
+TXN000540,2024-01-23 12:00:00,1043,Prepaid,Balance Inquiry,3222,Success,Lahore
+TXN000541,2024-01-23 13:00:00,1074,Debit,Balance Inquiry,1654,Success,Karachi
+TXN000542,2024-01-23 14:00:00,1029,Credit,Deposit,3632,Success,Peshawar
+TXN000543,2024-01-23 15:00:00,1085,Credit,Withdrawal,2400,Success,Islamabad
+TXN000544,2024-01-23 16:00:00,1019,Debit,Balance Inquiry,2593,Success,Peshawar
+TXN000545,2024-01-23 17:00:00,1013,Credit,Balance Inquiry,156,Success,Islamabad
+TXN000546,2024-01-23 18:00:00,1039,Prepaid,Withdrawal,2110,Success,Peshawar
+TXN000547,2024-01-23 19:00:00,1070,Prepaid,Withdrawal,751,Success,Peshawar
+TXN000548,2024-01-23 20:00:00,1029,Debit,Withdrawal,3699,Success,Lahore
+TXN000549,2024-01-23 21:00:00,1082,Credit,Deposit,4075,Success,Karachi
+TXN000550,2024-01-23 22:00:00,1002,Debit,Deposit,4035,Success,Lahore
+TXN000551,2024-01-23 23:00:00,1098,Debit,Deposit,3385,Success,Islamabad
+TXN000552,2024-01-24 00:00:00,1004,Prepaid,Deposit,838,Success,Lahore
+TXN000553,2024-01-24 01:00:00,1084,Credit,Withdrawal,44,Failed,Karachi
+TXN000554,2024-01-24 02:00:00,1000,Prepaid,Balance Inquiry,3844,Success,Karachi
+TXN000555,2024-01-24 03:00:00,1042,Debit,Deposit,3813,Success,Karachi
+TXN000556,2024-01-24 04:00:00,1030,Debit,Withdrawal,2584,Success,Islamabad
+TXN000557,2024-01-24 05:00:00,1097,Debit,Balance Inquiry,3141,Success,Islamabad
+TXN000558,2024-01-24 06:00:00,1065,Debit,Deposit,2145,Success,Islamabad
+TXN000559,2024-01-24 07:00:00,1097,Debit,Deposit,4740,Success,Islamabad
+TXN000560,2024-01-24 08:00:00,1041,Credit,Balance Inquiry,1757,Success,Lahore
+TXN000561,2024-01-24 09:00:00,1050,Credit,Balance Inquiry,4653,Success,Lahore
+TXN000562,2024-01-24 10:00:00,1050,Prepaid,Balance Inquiry,2485,Success,Peshawar
+TXN000563,2024-01-24 11:00:00,1075,Debit,Balance Inquiry,2120,Success,Islamabad
+TXN000564,2024-01-24 12:00:00,1050,Credit,Balance Inquiry,2769,Success,Islamabad
+TXN000565,2024-01-24 13:00:00,1091,Prepaid,Withdrawal,573,Success,Karachi
+TXN000566,2024-01-24 14:00:00,1019,Prepaid,Balance Inquiry,1689,Success,Karachi
+TXN000567,2024-01-24 15:00:00,1047,Debit,Balance Inquiry,2109,Success,Lahore
+TXN000568,2024-01-24 16:00:00,1024,Debit,Balance Inquiry,1819,Success,Peshawar
+TXN000569,2024-01-24 17:00:00,1086,Debit,Withdrawal,1996,Success,Islamabad
+TXN000570,2024-01-24 18:00:00,1013,Prepaid,Withdrawal,2957,Success,Peshawar
+TXN000571,2024-01-24 19:00:00,1070,Credit,Deposit,2510,Success,Peshawar
+TXN000572,2024-01-24 20:00:00,1091,Debit,Balance Inquiry,4356,Success,Peshawar
+TXN000573,2024-01-24 21:00:00,1029,Prepaid,Withdrawal,1261,Success,Peshawar
+TXN000574,2024-01-24 22:00:00,1027,Prepaid,Balance Inquiry,3914,Success,Peshawar
+TXN000575,2024-01-24 23:00:00,1076,Credit,Balance Inquiry,1644,Success,Peshawar
+TXN000576,2024-01-25 00:00:00,1059,Credit,Withdrawal,221,Success,Lahore
+TXN000577,2024-01-25 01:00:00,1057,Credit,Deposit,338,Success,Peshawar
+TXN000578,2024-01-25 02:00:00,1088,Debit,Deposit,3395,Success,Karachi
+TXN000579,2024-01-25 03:00:00,1009,Debit,Deposit,3766,Success,Lahore
+TXN000580,2024-01-25 04:00:00,1027,Credit,Balance Inquiry,4342,Success,Peshawar
+TXN000581,2024-01-25 05:00:00,1039,Prepaid,Deposit,1411,Success,Lahore
+TXN000582,2024-01-25 06:00:00,1091,Credit,Withdrawal,978,Success,Karachi
+TXN000583,2024-01-25 07:00:00,1007,Credit,Withdrawal,3410,Failed,Karachi
+TXN000584,2024-01-25 08:00:00,1045,Debit,Withdrawal,1952,Success,Karachi
+TXN000585,2024-01-25 09:00:00,1047,Debit,Withdrawal,1398,Success,Lahore
+TXN000586,2024-01-25 10:00:00,1001,Credit,Balance Inquiry,1820,Success,Karachi
+TXN000587,2024-01-25 11:00:00,1042,Credit,Balance Inquiry,4209,Success,Islamabad
+TXN000588,2024-01-25 12:00:00,1064,Credit,Deposit,95,Success,Islamabad
+TXN000589,2024-01-25 13:00:00,1042,Prepaid,Withdrawal,1206,Success,Islamabad
+TXN000590,2024-01-25 14:00:00,1030,Debit,Balance Inquiry,3907,Success,Peshawar
+TXN000591,2024-01-25 15:00:00,1058,Credit,Withdrawal,620,Success,Peshawar
+TXN000592,2024-01-25 16:00:00,1098,Credit,Balance Inquiry,172,Success,Karachi
+TXN000593,2024-01-25 17:00:00,1012,Debit,Deposit,3909,Success,Karachi
+TXN000594,2024-01-25 18:00:00,1028,Prepaid,Deposit,3728,Success,Islamabad
+TXN000595,2024-01-25 19:00:00,1093,Credit,Balance Inquiry,1155,Success,Lahore
+TXN000596,2024-01-25 20:00:00,1029,Prepaid,Withdrawal,2733,Success,Karachi
+TXN000597,2024-01-25 21:00:00,1068,Credit,Balance Inquiry,889,Success,Lahore
+TXN000598,2024-01-25 22:00:00,1035,Debit,Withdrawal,3570,Success,Lahore
+TXN000599,2024-01-25 23:00:00,1082,Prepaid,Balance Inquiry,2863,Success,Peshawar
+TXN000600,2024-01-26 00:00:00,1058,Prepaid,Deposit,3973,Success,Karachi
+TXN000601,2024-01-26 01:00:00,1089,Prepaid,Balance Inquiry,331,Success,Islamabad
+TXN000602,2024-01-26 02:00:00,1063,Credit,Withdrawal,2183,Success,Peshawar
+TXN000603,2024-01-26 03:00:00,1058,Credit,Deposit,2801,Success,Peshawar
+TXN000604,2024-01-26 04:00:00,1048,Debit,Balance Inquiry,410,Success,Karachi
+TXN000605,2024-01-26 05:00:00,1004,Debit,Deposit,111,Success,Karachi
+TXN000606,2024-01-26 06:00:00,1012,Prepaid,Withdrawal,4543,Success,Karachi
+TXN000607,2024-01-26 07:00:00,1071,Prepaid,Balance Inquiry,2153,Success,Lahore
+TXN000608,2024-01-26 08:00:00,1063,Credit,Deposit,4799,Success,Karachi
+TXN000609,2024-01-26 09:00:00,1056,Prepaid,Withdrawal,2088,Success,Karachi
+TXN000610,2024-01-26 10:00:00,1011,Debit,Balance Inquiry,4831,Success,Islamabad
+TXN000611,2024-01-26 11:00:00,1082,Debit,Withdrawal,445,Success,Peshawar
+TXN000612,2024-01-26 12:00:00,1079,Credit,Deposit,3799,Success,Islamabad
+TXN000613,2024-01-26 13:00:00,1053,Credit,Deposit,428,Failed,Islamabad
+TXN000614,2024-01-26 14:00:00,1025,Debit,Deposit,133,Success,Karachi
+TXN000615,2024-01-26 15:00:00,1081,Debit,Withdrawal,2943,Success,Lahore
+TXN000616,2024-01-26 16:00:00,1052,Debit,Withdrawal,1811,Success,Islamabad
+TXN000617,2024-01-26 17:00:00,1099,Credit,Withdrawal,40,Success,Islamabad
+TXN000618,2024-01-26 18:00:00,1028,Credit,Balance Inquiry,4696,Success,Islamabad
+TXN000619,2024-01-26 19:00:00,1035,Credit,Deposit,3663,Success,Karachi
+TXN000620,2024-01-26 20:00:00,1080,Debit,Balance Inquiry,1628,Success,Karachi
+TXN000621,2024-01-26 21:00:00,1017,Debit,Deposit,1855,Success,Peshawar
+TXN000622,2024-01-26 22:00:00,1032,Credit,Balance Inquiry,555,Success,Islamabad
+TXN000623,2024-01-26 23:00:00,1039,Credit,Balance Inquiry,1328,Success,Peshawar
+TXN000624,2024-01-27 00:00:00,1072,Prepaid,Deposit,2156,Success,Lahore
+TXN000625,2024-01-27 01:00:00,1075,Prepaid,Deposit,4756,Success,Lahore
+TXN000626,2024-01-27 02:00:00,1078,Debit,Withdrawal,4459,Success,Lahore
+TXN000627,2024-01-27 03:00:00,1043,Debit,Deposit,131,Success,Islamabad
+TXN000628,2024-01-27 04:00:00,1061,Prepaid,Deposit,2435,Success,Islamabad
+TXN000629,2024-01-27 05:00:00,1058,Credit,Deposit,3142,Success,Islamabad
+TXN000630,2024-01-27 06:00:00,1077,Prepaid,Withdrawal,1462,Success,Lahore
+TXN000631,2024-01-27 07:00:00,1012,Credit,Withdrawal,108,Success,Islamabad
+TXN000632,2024-01-27 08:00:00,1031,Prepaid,Deposit,3674,Success,Karachi
+TXN000633,2024-01-27 09:00:00,1072,Credit,Deposit,1922,Success,Islamabad
+TXN000634,2024-01-27 10:00:00,1020,Debit,Deposit,697,Success,Islamabad
+TXN000635,2024-01-27 11:00:00,1028,Prepaid,Deposit,1576,Success,Islamabad
+TXN000636,2024-01-27 12:00:00,1097,Debit,Deposit,2381,Success,Karachi
+TXN000637,2024-01-27 13:00:00,1019,Credit,Withdrawal,420,Success,Islamabad
+TXN000638,2024-01-27 14:00:00,1099,Debit,Deposit,2709,Success,Karachi
+TXN000639,2024-01-27 15:00:00,1086,Prepaid,Withdrawal,3920,Success,Karachi
+TXN000640,2024-01-27 16:00:00,1015,Credit,Balance Inquiry,2468,Failed,Peshawar
+TXN000641,2024-01-27 17:00:00,1056,Credit,Withdrawal,2867,Success,Karachi
+TXN000642,2024-01-27 18:00:00,1032,Debit,Withdrawal,3232,Success,Lahore
+TXN000643,2024-01-27 19:00:00,1048,Credit,Withdrawal,405,Success,Lahore
+TXN000644,2024-01-27 20:00:00,1060,Debit,Balance Inquiry,425,Success,Karachi
+TXN000645,2024-01-27 21:00:00,1089,Debit,Withdrawal,4886,Success,Karachi
+TXN000646,2024-01-27 22:00:00,1093,Debit,Balance Inquiry,1452,Success,Islamabad
+TXN000647,2024-01-27 23:00:00,1008,Prepaid,Withdrawal,571,Success,Lahore
+TXN000648,2024-01-28 00:00:00,1017,Prepaid,Balance Inquiry,2183,Success,Islamabad
+TXN000649,2024-01-28 01:00:00,1069,Credit,Withdrawal,2470,Success,Karachi
+TXN000650,2024-01-28 02:00:00,1020,Credit,Withdrawal,2183,Success,Islamabad
+TXN000651,2024-01-28 03:00:00,1032,Debit,Deposit,171,Success,Karachi
+TXN000652,2024-01-28 04:00:00,1058,Credit,Balance Inquiry,2883,Success,Lahore
+TXN000653,2024-01-28 05:00:00,1017,Debit,Withdrawal,2040,Success,Islamabad
+TXN000654,2024-01-28 06:00:00,1099,Credit,Balance Inquiry,4261,Success,Lahore
+TXN000655,2024-01-28 07:00:00,1067,Debit,Withdrawal,2468,Success,Karachi
+TXN000656,2024-01-28 08:00:00,1022,Debit,Withdrawal,4624,Success,Islamabad
+TXN000657,2024-01-28 09:00:00,1036,Prepaid,Withdrawal,4284,Success,Islamabad
+TXN000658,2024-01-28 10:00:00,1064,Credit,Withdrawal,1340,Success,Karachi
+TXN000659,2024-01-28 11:00:00,1032,Credit,Balance Inquiry,3394,Success,Lahore
+TXN000660,2024-01-28 12:00:00,1062,Credit,Deposit,1627,Success,Karachi
+TXN000661,2024-01-28 13:00:00,1094,Prepaid,Withdrawal,1774,Success,Peshawar
+TXN000662,2024-01-28 14:00:00,1036,Credit,Balance Inquiry,2623,Success,Islamabad
+TXN000663,2024-01-28 15:00:00,1019,Prepaid,Withdrawal,937,Success,Peshawar
+TXN000664,2024-01-28 16:00:00,1028,Debit,Withdrawal,3537,Success,Karachi
+TXN000665,2024-01-28 17:00:00,1051,Debit,Deposit,245,Success,Karachi
+TXN000666,2024-01-28 18:00:00,1055,Debit,Balance Inquiry,2175,Success,Lahore
+TXN000667,2024-01-28 19:00:00,1002,Debit,Deposit,1655,Success,Lahore
+TXN000668,2024-01-28 20:00:00,1064,Debit,Withdrawal,1457,Success,Lahore
+TXN000669,2024-01-28 21:00:00,1016,Debit,Deposit,332,Success,Lahore
+TXN000670,2024-01-28 22:00:00,1062,Debit,Balance Inquiry,219,Success,Karachi
+TXN000671,2024-01-28 23:00:00,1088,Prepaid,Balance Inquiry,896,Success,Islamabad
+TXN000672,2024-01-29 00:00:00,1019,Credit,Withdrawal,2174,Success,Islamabad
+TXN000673,2024-01-29 01:00:00,1078,Debit,Balance Inquiry,3260,Success,Lahore
+TXN000674,2024-01-29 02:00:00,1003,Credit,Deposit,854,Success,Karachi
+TXN000675,2024-01-29 03:00:00,1055,Credit,Deposit,1023,Success,Islamabad
+TXN000676,2024-01-29 04:00:00,1066,Debit,Balance Inquiry,4652,Success,Islamabad
+TXN000677,2024-01-29 05:00:00,1022,Debit,Deposit,1882,Success,Peshawar
+TXN000678,2024-01-29 06:00:00,1078,Prepaid,Deposit,549,Success,Lahore
+TXN000679,2024-01-29 07:00:00,1055,Prepaid,Deposit,55,Success,Lahore
+TXN000680,2024-01-29 08:00:00,1041,Credit,Withdrawal,4245,Success,Islamabad
+TXN000681,2024-01-29 09:00:00,1001,Credit,Withdrawal,4565,Success,Islamabad
+TXN000682,2024-01-29 10:00:00,1013,Debit,Deposit,4031,Success,Islamabad
+TXN000683,2024-01-29 11:00:00,1071,Credit,Withdrawal,4207,Success,Peshawar
+TXN000684,2024-01-29 12:00:00,1040,Prepaid,Balance Inquiry,2570,Success,Karachi
+TXN000685,2024-01-29 13:00:00,1071,Debit,Deposit,491,Success,Peshawar
+TXN000686,2024-01-29 14:00:00,1096,Credit,Deposit,499,Success,Islamabad
+TXN000687,2024-01-29 15:00:00,1064,Credit,Balance Inquiry,3429,Success,Peshawar
+TXN000688,2024-01-29 16:00:00,1074,Prepaid,Withdrawal,4071,Success,Lahore
+TXN000689,2024-01-29 17:00:00,1061,Debit,Withdrawal,2469,Success,Peshawar
+TXN000690,2024-01-29 18:00:00,1030,Credit,Balance Inquiry,3393,Success,Peshawar
+TXN000691,2024-01-29 19:00:00,1007,Prepaid,Withdrawal,4113,Success,Peshawar
+TXN000692,2024-01-29 20:00:00,1061,Debit,Balance Inquiry,4326,Success,Karachi
+TXN000693,2024-01-29 21:00:00,1024,Prepaid,Balance Inquiry,910,Success,Karachi
+TXN000694,2024-01-29 22:00:00,1012,Credit,Withdrawal,1018,Success,Lahore
+TXN000695,2024-01-29 23:00:00,1057,Prepaid,Withdrawal,916,Success,Islamabad
+TXN000696,2024-01-30 00:00:00,1061,Debit,Balance Inquiry,1795,Success,Lahore
+TXN000697,2024-01-30 01:00:00,1039,Credit,Deposit,4770,Success,Karachi
+TXN000698,2024-01-30 02:00:00,1062,Prepaid,Withdrawal,3696,Success,Lahore
+TXN000699,2024-01-30 03:00:00,1099,Prepaid,Withdrawal,1057,Success,Karachi
+TXN000700,2024-01-30 04:00:00,1075,Credit,Withdrawal,4747,Success,Karachi
+TXN000701,2024-01-30 05:00:00,1092,Debit,Deposit,2186,Success,Karachi
+TXN000702,2024-01-30 06:00:00,1006,Credit,Balance Inquiry,3889,Success,Islamabad
+TXN000703,2024-01-30 07:00:00,1015,Credit,Withdrawal,852,Success,Peshawar
+TXN000704,2024-01-30 08:00:00,1035,Debit,Deposit,3597,Success,Karachi
+TXN000705,2024-01-30 09:00:00,1058,Prepaid,Withdrawal,1638,Success,Islamabad
+TXN000706,2024-01-30 10:00:00,1069,Prepaid,Balance Inquiry,2655,Success,Islamabad
+TXN000707,2024-01-30 11:00:00,1069,Debit,Deposit,1665,Success,Islamabad
+TXN000708,2024-01-30 12:00:00,1090,Debit,Withdrawal,4358,Success,Peshawar
+TXN000709,2024-01-30 13:00:00,1013,Prepaid,Deposit,3046,Success,Karachi
+TXN000710,2024-01-30 14:00:00,1017,Prepaid,Balance Inquiry,2898,Success,Islamabad
+TXN000711,2024-01-30 15:00:00,1031,Debit,Withdrawal,2655,Success,Lahore
+TXN000712,2024-01-30 16:00:00,1016,Debit,Withdrawal,461,Success,Peshawar
+TXN000713,2024-01-30 17:00:00,1071,Credit,Deposit,4784,Success,Peshawar
+TXN000714,2024-01-30 18:00:00,1041,Credit,Withdrawal,4821,Success,Islamabad
+TXN000715,2024-01-30 19:00:00,1090,Debit,Balance Inquiry,4043,Success,Lahore
+TXN000716,2024-01-30 20:00:00,1028,Prepaid,Deposit,3258,Success,Peshawar
+TXN000717,2024-01-30 21:00:00,1034,Credit,Balance Inquiry,3722,Success,Karachi
+TXN000718,2024-01-30 22:00:00,1029,Credit,Deposit,1063,Success,Islamabad
+TXN000719,2024-01-30 23:00:00,1023,Debit,Deposit,1497,Success,Lahore
+TXN000720,2024-01-31 00:00:00,1084,Credit,Withdrawal,1558,Success,Lahore
+TXN000721,2024-01-31 01:00:00,1082,Debit,Deposit,1528,Success,Karachi
+TXN000722,2024-01-31 02:00:00,1029,Credit,Deposit,1987,Success,Islamabad
+TXN000723,2024-01-31 03:00:00,1058,Credit,Balance Inquiry,2298,Success,Lahore
+TXN000724,2024-01-31 04:00:00,1087,Prepaid,Balance Inquiry,75,Success,Islamabad
+TXN000725,2024-01-31 05:00:00,1047,Credit,Withdrawal,1480,Success,Peshawar
+TXN000726,2024-01-31 06:00:00,1090,Credit,Balance Inquiry,2261,Success,Karachi
+TXN000727,2024-01-31 07:00:00,1025,Debit,Withdrawal,945,Success,Islamabad
+TXN000728,2024-01-31 08:00:00,1022,Credit,Deposit,4678,Success,Islamabad
+TXN000729,2024-01-31 09:00:00,1007,Prepaid,Balance Inquiry,999,Failed,Lahore
+TXN000730,2024-01-31 10:00:00,1063,Credit,Deposit,4785,Success,Islamabad
+TXN000731,2024-01-31 11:00:00,1001,Prepaid,Balance Inquiry,1907,Success,Islamabad
+TXN000732,2024-01-31 12:00:00,1017,Credit,Deposit,2258,Success,Islamabad
+TXN000733,2024-01-31 13:00:00,1057,Credit,Balance Inquiry,1694,Success,Lahore
+TXN000734,2024-01-31 14:00:00,1044,Debit,Deposit,4483,Success,Peshawar
+TXN000735,2024-01-31 15:00:00,1019,Prepaid,Deposit,4706,Success,Islamabad
+TXN000736,2024-01-31 16:00:00,1051,Prepaid,Deposit,2134,Success,Peshawar
+TXN000737,2024-01-31 17:00:00,1097,Credit,Withdrawal,3033,Success,Lahore
+TXN000738,2024-01-31 18:00:00,1098,Credit,Withdrawal,1211,Success,Peshawar
+TXN000739,2024-01-31 19:00:00,1010,Prepaid,Balance Inquiry,4351,Success,Peshawar
+TXN000740,2024-01-31 20:00:00,1075,Credit,Balance Inquiry,970,Success,Karachi
+TXN000741,2024-01-31 21:00:00,1045,Prepaid,Balance Inquiry,511,Success,Peshawar
+TXN000742,2024-01-31 22:00:00,1046,Credit,Deposit,1225,Success,Karachi
+TXN000743,2024-01-31 23:00:00,1039,Prepaid,Balance Inquiry,214,Success,Peshawar
+TXN000744,2024-02-01 00:00:00,1083,Prepaid,Withdrawal,706,Success,Peshawar
+TXN000745,2024-02-01 01:00:00,1023,Debit,Withdrawal,4171,Success,Karachi
+TXN000746,2024-02-01 02:00:00,1058,Prepaid,Withdrawal,1880,Success,Lahore
+TXN000747,2024-02-01 03:00:00,1074,Debit,Balance Inquiry,2197,Success,Lahore
+TXN000748,2024-02-01 04:00:00,1041,Prepaid,Withdrawal,1992,Success,Lahore
+TXN000749,2024-02-01 05:00:00,1064,Credit,Deposit,2762,Success,Peshawar
+TXN000750,2024-02-01 06:00:00,1011,Debit,Deposit,1981,Success,Karachi
+TXN000751,2024-02-01 07:00:00,1072,Credit,Deposit,1378,Success,Peshawar
+TXN000752,2024-02-01 08:00:00,1030,Prepaid,Deposit,189,Success,Lahore
+TXN000753,2024-02-01 09:00:00,1008,Prepaid,Balance Inquiry,2177,Success,Peshawar
+TXN000754,2024-02-01 10:00:00,1029,Credit,Balance Inquiry,822,Success,Lahore
+TXN000755,2024-02-01 11:00:00,1035,Prepaid,Withdrawal,680,Success,Karachi
+TXN000756,2024-02-01 12:00:00,1064,Prepaid,Withdrawal,1499,Success,Karachi
+TXN000757,2024-02-01 13:00:00,1051,Credit,Balance Inquiry,4958,Success,Lahore
+TXN000758,2024-02-01 14:00:00,1083,Debit,Balance Inquiry,2872,Success,Karachi
+TXN000759,2024-02-01 15:00:00,1042,Credit,Withdrawal,2757,Success,Lahore
+TXN000760,2024-02-01 16:00:00,1088,Credit,Withdrawal,805,Success,Islamabad
+TXN000761,2024-02-01 17:00:00,1004,Prepaid,Withdrawal,512,Success,Lahore
+TXN000762,2024-02-01 18:00:00,1032,Prepaid,Withdrawal,144,Success,Islamabad
+TXN000763,2024-02-01 19:00:00,1019,Prepaid,Deposit,4260,Success,Karachi
+TXN000764,2024-02-01 20:00:00,1038,Credit,Deposit,4185,Success,Peshawar
+TXN000765,2024-02-01 21:00:00,1094,Prepaid,Balance Inquiry,2161,Success,Karachi
+TXN000766,2024-02-01 22:00:00,1013,Prepaid,Withdrawal,3514,Success,Peshawar
+TXN000767,2024-02-01 23:00:00,1016,Prepaid,Balance Inquiry,3183,Success,Peshawar
+TXN000768,2024-02-02 00:00:00,1040,Prepaid,Withdrawal,2212,Success,Karachi
+TXN000769,2024-02-02 01:00:00,1085,Credit,Balance Inquiry,803,Success,Peshawar
+TXN000770,2024-02-02 02:00:00,1000,Debit,Deposit,62,Success,Karachi
+TXN000771,2024-02-02 03:00:00,1082,Credit,Balance Inquiry,1990,Success,Karachi
+TXN000772,2024-02-02 04:00:00,1077,Prepaid,Withdrawal,1154,Success,Peshawar
+TXN000773,2024-02-02 05:00:00,1039,Credit,Deposit,2499,Success,Karachi
+TXN000774,2024-02-02 06:00:00,1004,Prepaid,Deposit,1045,Success,Peshawar
+TXN000775,2024-02-02 07:00:00,1046,Prepaid,Deposit,2496,Success,Islamabad
+TXN000776,2024-02-02 08:00:00,1070,Prepaid,Withdrawal,2660,Success,Peshawar
+TXN000777,2024-02-02 09:00:00,1082,Credit,Deposit,4102,Success,Karachi
+TXN000778,2024-02-02 10:00:00,1015,Prepaid,Balance Inquiry,4460,Success,Islamabad
+TXN000779,2024-02-02 11:00:00,1068,Prepaid,Balance Inquiry,2489,Success,Lahore
+TXN000780,2024-02-02 12:00:00,1055,Credit,Deposit,52,Success,Lahore
+TXN000781,2024-02-02 13:00:00,1083,Credit,Balance Inquiry,1526,Success,Peshawar
+TXN000782,2024-02-02 14:00:00,1071,Credit,Withdrawal,1150,Success,Karachi
+TXN000783,2024-02-02 15:00:00,1075,Debit,Deposit,1353,Success,Peshawar
+TXN000784,2024-02-02 16:00:00,1085,Debit,Balance Inquiry,3684,Success,Peshawar
+TXN000785,2024-02-02 17:00:00,1069,Credit,Balance Inquiry,1552,Success,Karachi
+TXN000786,2024-02-02 18:00:00,1039,Credit,Balance Inquiry,2813,Success,Peshawar
+TXN000787,2024-02-02 19:00:00,1091,Debit,Deposit,2372,Success,Lahore
+TXN000788,2024-02-02 20:00:00,1055,Prepaid,Withdrawal,4588,Success,Lahore
+TXN000789,2024-02-02 21:00:00,1082,Credit,Balance Inquiry,1336,Success,Lahore
+TXN000790,2024-02-02 22:00:00,1010,Debit,Balance Inquiry,2891,Success,Peshawar
+TXN000791,2024-02-02 23:00:00,1017,Prepaid,Balance Inquiry,174,Success,Karachi
+TXN000792,2024-02-03 00:00:00,1054,Credit,Balance Inquiry,1542,Success,Islamabad
+TXN000793,2024-02-03 01:00:00,1074,Debit,Withdrawal,1012,Success,Lahore
+TXN000794,2024-02-03 02:00:00,1095,Credit,Balance Inquiry,648,Success,Lahore
+TXN000795,2024-02-03 03:00:00,1008,Credit,Balance Inquiry,2899,Success,Karachi
+TXN000796,2024-02-03 04:00:00,1086,Debit,Balance Inquiry,4386,Success,Peshawar
+TXN000797,2024-02-03 05:00:00,1042,Credit,Balance Inquiry,1367,Success,Peshawar
+TXN000798,2024-02-03 06:00:00,1095,Prepaid,Balance Inquiry,1449,Success,Islamabad
+TXN000799,2024-02-03 07:00:00,1039,Prepaid,Balance Inquiry,1672,Success,Peshawar
+TXN000800,2024-02-03 08:00:00,1091,Debit,Deposit,2117,Success,Peshawar
+TXN000801,2024-02-03 09:00:00,1020,Prepaid,Balance Inquiry,1307,Success,Islamabad
+TXN000802,2024-02-03 10:00:00,1034,Prepaid,Balance Inquiry,4009,Success,Karachi
+TXN000803,2024-02-03 11:00:00,1093,Credit,Withdrawal,501,Success,Karachi
+TXN000804,2024-02-03 12:00:00,1098,Credit,Deposit,975,Failed,Islamabad
+TXN000805,2024-02-03 13:00:00,1009,Prepaid,Deposit,918,Success,Islamabad
+TXN000806,2024-02-03 14:00:00,1014,Credit,Withdrawal,4372,Success,Lahore
+TXN000807,2024-02-03 15:00:00,1000,Credit,Deposit,1287,Success,Lahore
+TXN000808,2024-02-03 16:00:00,1093,Credit,Balance Inquiry,2397,Success,Karachi
+TXN000809,2024-02-03 17:00:00,1032,Prepaid,Balance Inquiry,4199,Success,Peshawar
+TXN000810,2024-02-03 18:00:00,1053,Credit,Withdrawal,1947,Success,Karachi
+TXN000811,2024-02-03 19:00:00,1099,Prepaid,Withdrawal,1121,Failed,Peshawar
+TXN000812,2024-02-03 20:00:00,1083,Credit,Withdrawal,852,Success,Karachi
+TXN000813,2024-02-03 21:00:00,1026,Credit,Deposit,4145,Success,Islamabad
+TXN000814,2024-02-03 22:00:00,1037,Credit,Balance Inquiry,1962,Success,Karachi
+TXN000815,2024-02-03 23:00:00,1083,Debit,Balance Inquiry,3721,Success,Lahore
+TXN000816,2024-02-04 00:00:00,1049,Credit,Balance Inquiry,699,Success,Karachi
+TXN000817,2024-02-04 01:00:00,1017,Credit,Withdrawal,4871,Success,Karachi
+TXN000818,2024-02-04 02:00:00,1094,Prepaid,Deposit,258,Success,Karachi
+TXN000819,2024-02-04 03:00:00,1058,Debit,Balance Inquiry,3772,Success,Karachi
+TXN000820,2024-02-04 04:00:00,1077,Prepaid,Withdrawal,2852,Success,Karachi
+TXN000821,2024-02-04 05:00:00,1095,Prepaid,Deposit,593,Success,Lahore
+TXN000822,2024-02-04 06:00:00,1061,Debit,Balance Inquiry,3103,Success,Lahore
+TXN000823,2024-02-04 07:00:00,1071,Credit,Balance Inquiry,4701,Success,Islamabad
+TXN000824,2024-02-04 08:00:00,1085,Prepaid,Withdrawal,2030,Success,Lahore
+TXN000825,2024-02-04 09:00:00,1098,Prepaid,Balance Inquiry,4213,Success,Karachi
+TXN000826,2024-02-04 10:00:00,1053,Prepaid,Withdrawal,3695,Success,Karachi
+TXN000827,2024-02-04 11:00:00,1057,Debit,Balance Inquiry,2229,Success,Islamabad
+TXN000828,2024-02-04 12:00:00,1066,Credit,Withdrawal,490,Success,Karachi
+TXN000829,2024-02-04 13:00:00,1098,Credit,Withdrawal,2179,Success,Lahore
+TXN000830,2024-02-04 14:00:00,1045,Credit,Withdrawal,1573,Success,Peshawar
+TXN000831,2024-02-04 15:00:00,1083,Credit,Balance Inquiry,174,Success,Lahore
+TXN000832,2024-02-04 16:00:00,1027,Credit,Deposit,4106,Success,Lahore
+TXN000833,2024-02-04 17:00:00,1077,Credit,Balance Inquiry,1103,Success,Peshawar
+TXN000834,2024-02-04 18:00:00,1011,Debit,Withdrawal,4730,Success,Islamabad
+TXN000835,2024-02-04 19:00:00,1088,Credit,Balance Inquiry,3580,Success,Karachi
+TXN000836,2024-02-04 20:00:00,1034,Prepaid,Balance Inquiry,3920,Success,Lahore
+TXN000837,2024-02-04 21:00:00,1063,Credit,Deposit,570,Failed,Peshawar
+TXN000838,2024-02-04 22:00:00,1014,Prepaid,Deposit,948,Success,Islamabad
+TXN000839,2024-02-04 23:00:00,1035,Debit,Deposit,4958,Success,Lahore
+TXN000840,2024-02-05 00:00:00,1009,Debit,Deposit,2712,Success,Islamabad
+TXN000841,2024-02-05 01:00:00,1052,Credit,Deposit,127,Success,Peshawar
+TXN000842,2024-02-05 02:00:00,1098,Debit,Balance Inquiry,500,Success,Karachi
+TXN000843,2024-02-05 03:00:00,1022,Debit,Withdrawal,4955,Success,Peshawar
+TXN000844,2024-02-05 04:00:00,1026,Credit,Balance Inquiry,604,Success,Islamabad
+TXN000845,2024-02-05 05:00:00,1077,Credit,Balance Inquiry,1495,Success,Karachi
+TXN000846,2024-02-05 06:00:00,1018,Credit,Balance Inquiry,650,Success,Lahore
+TXN000847,2024-02-05 07:00:00,1017,Credit,Balance Inquiry,2315,Success,Karachi
+TXN000848,2024-02-05 08:00:00,1021,Prepaid,Balance Inquiry,2912,Success,Islamabad
+TXN000849,2024-02-05 09:00:00,1057,Debit,Deposit,2736,Success,Peshawar
+TXN000850,2024-02-05 10:00:00,1050,Prepaid,Deposit,3683,Success,Karachi
+TXN000851,2024-02-05 11:00:00,1053,Debit,Balance Inquiry,1461,Success,Peshawar
+TXN000852,2024-02-05 12:00:00,1002,Prepaid,Withdrawal,1245,Success,Islamabad
+TXN000853,2024-02-05 13:00:00,1067,Prepaid,Balance Inquiry,1118,Success,Karachi
+TXN000854,2024-02-05 14:00:00,1031,Prepaid,Balance Inquiry,3428,Success,Islamabad
+TXN000855,2024-02-05 15:00:00,1076,Prepaid,Withdrawal,271,Success,Karachi
+TXN000856,2024-02-05 16:00:00,1083,Credit,Deposit,2409,Success,Islamabad
+TXN000857,2024-02-05 17:00:00,1010,Credit,Balance Inquiry,4120,Success,Peshawar
+TXN000858,2024-02-05 18:00:00,1029,Debit,Withdrawal,1162,Failed,Karachi
+TXN000859,2024-02-05 19:00:00,1062,Prepaid,Withdrawal,4862,Success,Peshawar
+TXN000860,2024-02-05 20:00:00,1017,Debit,Balance Inquiry,4033,Success,Karachi
+TXN000861,2024-02-05 21:00:00,1041,Debit,Withdrawal,645,Success,Lahore
+TXN000862,2024-02-05 22:00:00,1035,Debit,Balance Inquiry,3330,Success,Karachi
+TXN000863,2024-02-05 23:00:00,1061,Prepaid,Withdrawal,4301,Success,Islamabad
+TXN000864,2024-02-06 00:00:00,1074,Prepaid,Deposit,4237,Success,Lahore
+TXN000865,2024-02-06 01:00:00,1069,Credit,Balance Inquiry,3608,Success,Peshawar
+TXN000866,2024-02-06 02:00:00,1031,Prepaid,Balance Inquiry,4920,Success,Islamabad
+TXN000867,2024-02-06 03:00:00,1058,Credit,Withdrawal,3756,Failed,Peshawar
+TXN000868,2024-02-06 04:00:00,1080,Prepaid,Deposit,3196,Success,Islamabad
+TXN000869,2024-02-06 05:00:00,1073,Credit,Withdrawal,1951,Success,Lahore
+TXN000870,2024-02-06 06:00:00,1078,Prepaid,Withdrawal,2992,Success,Karachi
+TXN000871,2024-02-06 07:00:00,1052,Debit,Deposit,306,Success,Peshawar
+TXN000872,2024-02-06 08:00:00,1058,Prepaid,Deposit,1503,Success,Peshawar
+TXN000873,2024-02-06 09:00:00,1046,Debit,Balance Inquiry,3458,Success,Lahore
+TXN000874,2024-02-06 10:00:00,1061,Credit,Balance Inquiry,2243,Success,Peshawar
+TXN000875,2024-02-06 11:00:00,1028,Debit,Withdrawal,4811,Success,Karachi
+TXN000876,2024-02-06 12:00:00,1045,Prepaid,Balance Inquiry,2517,Success,Islamabad
+TXN000877,2024-02-06 13:00:00,1022,Prepaid,Balance Inquiry,3300,Success,Karachi
+TXN000878,2024-02-06 14:00:00,1050,Debit,Withdrawal,1933,Success,Lahore
+TXN000879,2024-02-06 15:00:00,1069,Prepaid,Withdrawal,1185,Failed,Peshawar
+TXN000880,2024-02-06 16:00:00,1078,Debit,Balance Inquiry,4584,Success,Peshawar
+TXN000881,2024-02-06 17:00:00,1069,Prepaid,Balance Inquiry,2692,Success,Lahore
+TXN000882,2024-02-06 18:00:00,1017,Credit,Withdrawal,718,Failed,Karachi
+TXN000883,2024-02-06 19:00:00,1019,Prepaid,Withdrawal,625,Success,Lahore
+TXN000884,2024-02-06 20:00:00,1037,Prepaid,Withdrawal,1078,Success,Peshawar
+TXN000885,2024-02-06 21:00:00,1097,Debit,Withdrawal,3595,Success,Islamabad
+TXN000886,2024-02-06 22:00:00,1002,Credit,Balance Inquiry,2021,Success,Karachi
+TXN000887,2024-02-06 23:00:00,1067,Debit,Balance Inquiry,3370,Success,Karachi
+TXN000888,2024-02-07 00:00:00,1029,Prepaid,Balance Inquiry,1720,Success,Karachi
+TXN000889,2024-02-07 01:00:00,1053,Prepaid,Deposit,2245,Success,Islamabad
+TXN000890,2024-02-07 02:00:00,1008,Prepaid,Deposit,467,Success,Islamabad
+TXN000891,2024-02-07 03:00:00,1084,Credit,Withdrawal,63,Success,Karachi
+TXN000892,2024-02-07 04:00:00,1087,Credit,Deposit,2860,Success,Lahore
+TXN000893,2024-02-07 05:00:00,1048,Credit,Withdrawal,320,Success,Karachi
+TXN000894,2024-02-07 06:00:00,1077,Debit,Balance Inquiry,2796,Success,Karachi
+TXN000895,2024-02-07 07:00:00,1047,Credit,Deposit,3416,Success,Islamabad
+TXN000896,2024-02-07 08:00:00,1072,Credit,Deposit,4540,Success,Peshawar
+TXN000897,2024-02-07 09:00:00,1025,Credit,Deposit,3468,Success,Islamabad
+TXN000898,2024-02-07 10:00:00,1031,Debit,Balance Inquiry,1575,Success,Karachi
+TXN000899,2024-02-07 11:00:00,1015,Debit,Deposit,2884,Success,Lahore
+TXN000900,2024-02-07 12:00:00,1045,Debit,Balance Inquiry,2306,Success,Karachi
+TXN000901,2024-02-07 13:00:00,1071,Prepaid,Balance Inquiry,1153,Success,Karachi
+TXN000902,2024-02-07 14:00:00,1078,Prepaid,Balance Inquiry,4350,Success,Karachi
+TXN000903,2024-02-07 15:00:00,1084,Debit,Withdrawal,3322,Success,Lahore
+TXN000904,2024-02-07 16:00:00,1019,Prepaid,Deposit,1309,Success,Lahore
+TXN000905,2024-02-07 17:00:00,1067,Prepaid,Withdrawal,545,Success,Lahore
+TXN000906,2024-02-07 18:00:00,1027,Debit,Withdrawal,2172,Success,Peshawar
+TXN000907,2024-02-07 19:00:00,1036,Credit,Withdrawal,3145,Success,Lahore
+TXN000908,2024-02-07 20:00:00,1037,Prepaid,Deposit,2901,Success,Peshawar
+TXN000909,2024-02-07 21:00:00,1057,Credit,Balance Inquiry,2870,Success,Peshawar
+TXN000910,2024-02-07 22:00:00,1058,Debit,Balance Inquiry,2715,Success,Islamabad
+TXN000911,2024-02-07 23:00:00,1056,Prepaid,Deposit,1790,Success,Islamabad
+TXN000912,2024-02-08 00:00:00,1006,Prepaid,Balance Inquiry,685,Success,Peshawar
+TXN000913,2024-02-08 01:00:00,1093,Credit,Balance Inquiry,1111,Success,Karachi
+TXN000914,2024-02-08 02:00:00,1085,Prepaid,Withdrawal,225,Success,Lahore
+TXN000915,2024-02-08 03:00:00,1038,Debit,Withdrawal,3628,Success,Karachi
+TXN000916,2024-02-08 04:00:00,1057,Debit,Deposit,3103,Success,Peshawar
+TXN000917,2024-02-08 05:00:00,1016,Prepaid,Withdrawal,921,Success,Karachi
+TXN000918,2024-02-08 06:00:00,1063,Debit,Deposit,1375,Success,Lahore
+TXN000919,2024-02-08 07:00:00,1087,Credit,Withdrawal,803,Success,Islamabad
+TXN000920,2024-02-08 08:00:00,1092,Debit,Withdrawal,2358,Success,Peshawar
+TXN000921,2024-02-08 09:00:00,1089,Prepaid,Withdrawal,3171,Success,Peshawar
+TXN000922,2024-02-08 10:00:00,1005,Credit,Deposit,139,Success,Karachi
+TXN000923,2024-02-08 11:00:00,1004,Credit,Balance Inquiry,3309,Success,Lahore
+TXN000924,2024-02-08 12:00:00,1073,Prepaid,Deposit,662,Success,Peshawar
+TXN000925,2024-02-08 13:00:00,1019,Prepaid,Balance Inquiry,527,Success,Lahore
+TXN000926,2024-02-08 14:00:00,1018,Prepaid,Withdrawal,4208,Success,Karachi
+TXN000927,2024-02-08 15:00:00,1063,Credit,Withdrawal,1326,Success,Peshawar
+TXN000928,2024-02-08 16:00:00,1005,Debit,Withdrawal,4559,Success,Lahore
+TXN000929,2024-02-08 17:00:00,1078,Debit,Withdrawal,511,Success,Karachi
+TXN000930,2024-02-08 18:00:00,1017,Debit,Deposit,4924,Failed,Islamabad
+TXN000931,2024-02-08 19:00:00,1060,Credit,Balance Inquiry,4570,Success,Peshawar
+TXN000932,2024-02-08 20:00:00,1063,Prepaid,Deposit,528,Success,Karachi
+TXN000933,2024-02-08 21:00:00,1019,Debit,Deposit,61,Failed,Islamabad
+TXN000934,2024-02-08 22:00:00,1040,Debit,Withdrawal,4132,Success,Islamabad
+TXN000935,2024-02-08 23:00:00,1011,Prepaid,Balance Inquiry,1768,Success,Peshawar
+TXN000936,2024-02-09 00:00:00,1098,Credit,Balance Inquiry,1231,Success,Islamabad
+TXN000937,2024-02-09 01:00:00,1050,Prepaid,Deposit,800,Failed,Peshawar
+TXN000938,2024-02-09 02:00:00,1014,Debit,Deposit,929,Success,Peshawar
+TXN000939,2024-02-09 03:00:00,1081,Prepaid,Deposit,2345,Success,Peshawar
+TXN000940,2024-02-09 04:00:00,1073,Credit,Withdrawal,3894,Success,Lahore
+TXN000941,2024-02-09 05:00:00,1021,Credit,Withdrawal,4536,Success,Karachi
+TXN000942,2024-02-09 06:00:00,1033,Prepaid,Balance Inquiry,1229,Success,Islamabad
+TXN000943,2024-02-09 07:00:00,1007,Debit,Balance Inquiry,3542,Success,Lahore
+TXN000944,2024-02-09 08:00:00,1055,Prepaid,Balance Inquiry,4696,Success,Peshawar
+TXN000945,2024-02-09 09:00:00,1055,Credit,Withdrawal,1813,Success,Islamabad
+TXN000946,2024-02-09 10:00:00,1005,Credit,Deposit,2888,Success,Islamabad
+TXN000947,2024-02-09 11:00:00,1019,Prepaid,Deposit,949,Success,Lahore
+TXN000948,2024-02-09 12:00:00,1045,Debit,Balance Inquiry,4339,Success,Karachi
+TXN000949,2024-02-09 13:00:00,1006,Prepaid,Deposit,3530,Success,Islamabad
+TXN000950,2024-02-09 14:00:00,1074,Prepaid,Balance Inquiry,3332,Success,Peshawar
+TXN000951,2024-02-09 15:00:00,1077,Credit,Balance Inquiry,2718,Success,Peshawar
+TXN000952,2024-02-09 16:00:00,1070,Debit,Withdrawal,1391,Success,Lahore
+TXN000953,2024-02-09 17:00:00,1082,Credit,Balance Inquiry,3607,Success,Islamabad
+TXN000954,2024-02-09 18:00:00,1080,Debit,Deposit,3894,Success,Lahore
+TXN000955,2024-02-09 19:00:00,1039,Prepaid,Withdrawal,243,Success,Karachi
+TXN000956,2024-02-09 20:00:00,1044,Debit,Balance Inquiry,1900,Success,Peshawar
+TXN000957,2024-02-09 21:00:00,1029,Prepaid,Balance Inquiry,882,Success,Karachi
+TXN000958,2024-02-09 22:00:00,1017,Credit,Balance Inquiry,2902,Success,Lahore
+TXN000959,2024-02-09 23:00:00,1027,Credit,Balance Inquiry,1612,Success,Peshawar
+TXN000960,2024-02-10 00:00:00,1072,Credit,Deposit,558,Success,Lahore
+TXN000961,2024-02-10 01:00:00,1036,Prepaid,Deposit,2343,Success,Karachi
+TXN000962,2024-02-10 02:00:00,1099,Debit,Balance Inquiry,728,Success,Peshawar
+TXN000963,2024-02-10 03:00:00,1057,Prepaid,Deposit,2855,Success,Peshawar
+TXN000964,2024-02-10 04:00:00,1066,Credit,Balance Inquiry,3552,Success,Islamabad
+TXN000965,2024-02-10 05:00:00,1052,Prepaid,Deposit,2819,Success,Peshawar
+TXN000966,2024-02-10 06:00:00,1079,Prepaid,Withdrawal,2376,Success,Karachi
+TXN000967,2024-02-10 07:00:00,1035,Debit,Withdrawal,2723,Success,Karachi
+TXN000968,2024-02-10 08:00:00,1061,Debit,Balance Inquiry,2958,Success,Lahore
+TXN000969,2024-02-10 09:00:00,1063,Debit,Withdrawal,2839,Success,Islamabad
+TXN000970,2024-02-10 10:00:00,1086,Debit,Withdrawal,1070,Success,Peshawar
+TXN000971,2024-02-10 11:00:00,1067,Prepaid,Balance Inquiry,2099,Success,Peshawar
+TXN000972,2024-02-10 12:00:00,1059,Credit,Deposit,1539,Success,Lahore
+TXN000973,2024-02-10 13:00:00,1055,Debit,Deposit,1408,Success,Peshawar
+TXN000974,2024-02-10 14:00:00,1005,Prepaid,Balance Inquiry,899,Success,Islamabad
+TXN000975,2024-02-10 15:00:00,1038,Debit,Withdrawal,2600,Success,Peshawar
+TXN000976,2024-02-10 16:00:00,1031,Debit,Balance Inquiry,972,Success,Lahore
+TXN000977,2024-02-10 17:00:00,1062,Prepaid,Deposit,626,Success,Islamabad
+TXN000978,2024-02-10 18:00:00,1031,Prepaid,Deposit,4934,Success,Lahore
+TXN000979,2024-02-10 19:00:00,1059,Prepaid,Deposit,3751,Success,Peshawar
+TXN000980,2024-02-10 20:00:00,1049,Credit,Deposit,26,Success,Islamabad
+TXN000981,2024-02-10 21:00:00,1034,Credit,Balance Inquiry,4765,Success,Peshawar
+TXN000982,2024-02-10 22:00:00,1050,Debit,Balance Inquiry,2143,Success,Islamabad
+TXN000983,2024-02-10 23:00:00,1030,Credit,Deposit,289,Success,Karachi
+TXN000984,2024-02-11 00:00:00,1021,Debit,Withdrawal,4232,Success,Karachi
+TXN000985,2024-02-11 01:00:00,1054,Credit,Withdrawal,3915,Failed,Lahore
+TXN000986,2024-02-11 02:00:00,1098,Prepaid,Deposit,1691,Success,Lahore
+TXN000987,2024-02-11 03:00:00,1061,Debit,Balance Inquiry,1134,Success,Peshawar
+TXN000988,2024-02-11 04:00:00,1061,Debit,Withdrawal,2241,Failed,Peshawar
+TXN000989,2024-02-11 05:00:00,1061,Credit,Withdrawal,1695,Failed,Islamabad
+TXN000990,2024-02-11 06:00:00,1088,Credit,Withdrawal,1478,Success,Karachi
+TXN000991,2024-02-11 07:00:00,1038,Prepaid,Balance Inquiry,187,Success,Peshawar
+TXN000992,2024-02-11 08:00:00,1042,Prepaid,Balance Inquiry,3933,Success,Peshawar
+TXN000993,2024-02-11 09:00:00,1056,Debit,Balance Inquiry,4846,Success,Peshawar
+TXN000994,2024-02-11 10:00:00,1055,Debit,Balance Inquiry,1945,Failed,Karachi
+TXN000995,2024-02-11 11:00:00,1098,Credit,Balance Inquiry,2819,Success,Islamabad
+TXN000996,2024-02-11 12:00:00,1017,Debit,Deposit,2258,Success,Lahore
+TXN000997,2024-02-11 13:00:00,1042,Debit,Balance Inquiry,426,Success,Islamabad
+TXN000998,2024-02-11 14:00:00,1021,Debit,Withdrawal,1213,Success,Peshawar
+TXN000999,2024-02-11 15:00:00,1084,Credit,Deposit,1621,Success,Karachi
